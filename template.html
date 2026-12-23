@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TechPulse – Daily Tech Alert Dashboard</title>
+<meta name="claude:search" content="A reading dashboard of daily tech updates on AI agents, coding tools, web and app development, and security. Browse, search and filter updates, open a brief with key facts, what to verify before posting, and source links. Mark items read or saved. Looks like a news wire desk with a list and a reading pane. Similar to a personal news reader or RSS inbox.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f6f8;--panel:#fff;--ink:#14181f;--muted:#5d6675;--line:#dfe3ea;--accent:#2540d9;--ok:#1c7a4b;--warn:#a15c00;--info:#4b5a78;--sel:#eef1fd;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1319;--panel:#171c24;--ink:#e8ebf0;--muted:#9aa4b5;--line:#2a313c;--accent:#8da2ff;--ok:#5fcf96;--warn:#e8a64a;--info:#a2b0cc;--sel:#1d2538;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1319;--panel:#171c24;--ink:#e8ebf0;--muted:#9aa4b5;--line:#2a313c;--accent:#8da2ff;--ok:#5fcf96;--warn:#e8a64a;--info:#a2b0cc;--sel:#1d2538;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "IBM Plex Sans",system-ui,sans-serif}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 40px}
+h1{font:600 28px/1.15 Newsreader,Georgia,serif;margin:0}
+.sub{color:var(--muted);margin:4px 0 0}
+.counts{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 0;color:var(--muted);font-size:14px}
+.counts b{color:var(--ink);font-weight:600}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:18px 0 14px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tab,.tog,.btn{background:none;border:1px solid transparent;border-radius:6px;padding:6px 11px;cursor:pointer;color:var(--muted)}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tog{border-color:var(--line)}
+.tog[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.btn{border-color:var(--line);color:var(--ink)}
+.btn:hover,.tab:hover{background:var(--sel)}
+#q{flex:1;min-width:180px;max-width:300px;margin-left:auto;padding:7px 11px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.app{display:grid;grid-template-columns:minmax(300px,410px) 1fr;gap:20px;align-items:start}
+ul{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+li+li{border-top:1px solid var(--line)}
+.row{display:block;width:100%;text-align:left;background:none;border:0;border-left:4px solid var(--info);padding:13px 14px;cursor:pointer}
+.row.ok{border-left-color:var(--ok)}.row.rep{border-left-color:var(--warn)}
+.row[aria-current=true]{background:var(--sel)}
+.row .t{font-weight:500;line-height:1.35}
+.row.read .t{font-weight:400;color:var(--muted)}
+.row .m{display:flex;gap:12px;color:var(--muted);font-size:13px;margin-top:5px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:7px}
+.row.read .dot{visibility:hidden}
+.pane{position:sticky;top:12px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:24px 26px;max-height:calc(100dvh - 24px);overflow:auto}
+.pane h2{font:600 26px/1.2 Newsreader,Georgia,serif;margin:6px 0 10px}
+.meta{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:14px;align-items:center}
+.chip{font-weight:600;padding:2px 9px;border-radius:99px;border:1px solid currentColor;font-size:13px}
+.chip.ok{color:var(--ok)}.chip.rep{color:var(--warn)}.chip.ven,.chip.pre,.chip.auto{color:var(--info)}
+.pane h3{font-size:15px;margin:22px 0 8px}
+.pane ul{background:none;border:0;border-radius:0;list-style:disc;padding-left:20px}
+.pane li{border:0;margin:5px 0}
+.verify{border-left:4px solid var(--warn);background:var(--sel);padding:4px 16px 8px;border-radius:0 6px 6px 0;margin-top:22px}
+.verify h3{margin-top:12px}
+.src a{color:var(--accent);overflow-wrap:anywhere}
+.acts{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}
+.empty{padding:28px 18px;color:var(--muted)}
+.close{display:none}
+@media (max-width:820px){
+.app{grid-template-columns:1fr}
+.pane{display:none}
+.pane.open{display:block;position:fixed;inset:0;z-index:5;max-height:none;border-radius:0;border:0;padding:calc(18px + env(safe-area-inset-top,0px)) 18px calc(24px + env(safe-area-inset-bottom,0px))}
+.close{display:inline-block}
+#q{max-width:none;margin-left:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>TechPulse</h1>
+<p class="sub">Daily tech updates for web, app, AI agents aur automation. Last updated __UPDATED__.</p>
+<div class="counts" id="counts"></div>
+</header>
+<div class="bar">
+<div class="tabs" id="tabs"></div>
+<button class="tog" id="tUnread" aria-pressed="false">Unread only</button>
+<button class="tog" id="tSaved" aria-pressed="false">Saved</button>
+<input id="q" type="search" placeholder="Search updates" aria-label="Search updates">
+<button class="btn" id="allRead">Mark all read</button>
+</div>
+<div class="app">
+<ul id="list"></ul>
+<article class="pane" id="pane" aria-live="polite"></article>
+</div>
+</div>
+<script>
+const DATA=/*DATA*/[];
+const CATS=["All",...[...new Set(DATA.map(x=>x.cat))].sort()];
+let mem={read:{},saved:{}},st={cat:"All",q:"",unread:false,saved:false,sel:null};
+try{const m=JSON.parse(localStorage.getItem("techpulse:v1"));if(m&&m.read&&m.saved)mem=m}catch(e){}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function persist(){try{localStorage.setItem("techpulse:v1",JSON.stringify(mem))}catch(e){}}
+function shown(){const q=st.q.toLowerCase();return DATA.filter(x=>(st.cat==="All"||x.cat===st.cat)&&(!st.unread||!mem.read[x.id])&&(!st.saved||mem.saved[x.id])&&(!q||(x.t+" "+x.sum+" "+(x.f||[]).join(" ")).toLowerCase().includes(q))).sort((a,b)=>b.d.localeCompare(a.d))}
+function render(){
+const un=DATA.filter(x=>!mem.read[x.id]).length,sv=DATA.filter(x=>mem.saved[x.id]).length,sources=new Set(DATA.flatMap(x=>x.src.map(s=>s[0]))).size;
+$("counts").innerHTML=`<span><b>${DATA.length}</b> updates</span><span><b>${un}</b> unread</span><span><b>${sv}</b> saved</span><span><b>${sources}</b> sources linked</span>`;
+$("tabs").innerHTML=CATS.map(c=>`<button class="tab" aria-pressed="${st.cat===c}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+$("tUnread").setAttribute("aria-pressed",st.unread);$("tSaved").setAttribute("aria-pressed",st.saved);
+const L=shown();
+$("list").innerHTML=L.length?L.map(x=>`<li><button class="row ${x.s==="ok"?"ok":x.s==="rep"?"rep":""} ${mem.read[x.id]?"read":""}" data-id="${x.id}" aria-current="${st.sel===x.id}"><div class="t"><span class="dot"></span>${esc(x.t)}</div><div class="m"><span>${esc(x.dl)}</span><span>${esc(x.cat)}</span><span>${esc(x.sl)}</span></div></button></li>`).join(""):`<li class="empty">Is filter mein koi update nahi mila. Filters hata kar dekho.</li>`;
+pane();
+}
+function pane(){
+const p=$("pane"),x=DATA.find(d=>d.id===st.sel);
+if(!x){p.classList.remove("open");p.innerHTML=`<p class="empty">Padhne ke liye list se koi update chuno.</p>`;return}
+p.classList.add("open");
+p.innerHTML=`<button class="btn close" id="back">Back to list</button>
+<div class="meta"><span class="chip ${x.s}">${esc(x.sl)}</span><span>${esc(x.dl)}</span><span>${esc(x.cat)}</span></div>
+<h2>${esc(x.t)}</h2><p>${esc(x.sum)}</p>
+${x.why?`<h3>Why it matters</h3><p>${esc(x.why)}</p>`:""}${x.angle?`<h3>Video angle</h3><p>${esc(x.angle)}</p>`:""}${x.f?`<h3>Key facts</h3><ul>${x.f.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>`:""}
+<div class="verify"><h3>Verify before you post</h3><ul>${(x.v||["Ye automatically collect hui update hai. Original source kholkar details verify karo."]).map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>
+<h3>Sources</h3><ul class="src">${x.src.map(s=>`<li><a href="${esc(s[1])}" target="_blank" rel="noopener noreferrer">${esc(s[0])}</a></li>`).join("")}</ul>
+<div class="acts"><button class="btn" id="sv">${mem.saved[x.id]?"Remove from saved":"Save for later"}</button><button class="btn" id="unr">Mark as unread</button></div>`;
+}
+document.addEventListener("click",e=>{
+const t=e.target.closest("button");if(!t)return;
+if(t.dataset.c){st.cat=t.dataset.c;render()}
+else if(t.dataset.id){st.sel=t.dataset.id;mem.read[st.sel]=1;persist();render();if(innerWidth>820)$("pane").scrollTop=0}
+else if(t.id==="tUnread"){st.unread=!st.unread;render()}
+else if(t.id==="tSaved"){st.saved=!st.saved;render()}
+else if(t.id==="allRead"){DATA.forEach(x=>mem.read[x.id]=1);persist();render()}
+else if(t.id==="back"){st.sel=null;render()}
+else if(t.id==="sv"){mem.saved[st.sel]=mem.saved[st.sel]?0:1;persist();render()}
+else if(t.id==="unr"){mem.read[st.sel]=0;st.sel=null;persist();render()}
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&st.sel&&innerWidth<=820){st.sel=null;render()}});
+$("q").addEventListener("input",e=>{st.q=e.target.value;render()});
+render();
+</script>
+</body>
+</html>

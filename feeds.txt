@@ -1,0 +1,33 @@
+# Format: Name | Feed URL      (# se shuru line comment hai)
+# NOTE: Ye URLs maine live test nahi kiye. Jo feed fail hoti hai, script use
+# skip karke alert ke end mein "Fail hue feeds" mein dikha deti hai.
+# Apne pasandida blogs ke RSS/Atom URLs yahan jod ya hata sakte ho.
+
+Hacker News (100+ pts) | https://hnrss.org/frontpage?points=100
+GitHub Changelog       | https://github.blog/changelog/feed/
+OpenAI News            | https://openai.com/news/rss.xml
+Google Developers Blog | https://developers.googleblog.com/feeds/posts/default
+TechCrunch AI          | https://techcrunch.com/category/artificial-intelligence/feed/
+InfoQ                  | https://feed.infoq.com/
+Help Net Security      | https://www.helpnetsecurity.com/feed/
+The Verge AI           | https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+Simon Willison         | https://simonwillison.net/atom/everything/
+DEV (AI tag)           | https://dev.to/feed/tag/ai
+web.dev                | https://web.dev/feed.xml
+Supabase Blog          | https://supabase.com/rss.xml
+
+# 30 updates/day ke liye extra feeds (ye bhi live test nahi hue)
+React Blog             | https://react.dev/rss.xml
+Next.js Blog           | https://nextjs.org/feed.xml
+Vercel                 | https://vercel.com/atom
+Cloudflare Blog        | https://blog.cloudflare.com/rss/
+Hugging Face Blog      | https://huggingface.co/blog/feed.xml
+Android Developers     | https://android-developers.googleblog.com/feeds/posts/default
+Node.js Blog           | https://nodejs.org/en/feed/blog.xml
+Stack Overflow Blog    | https://stackoverflow.blog/feed/
+Smashing Magazine      | https://www.smashingmagazine.com/feed/
+Ars Technica           | https://feeds.arstechnica.com/arstechnica/index
+MIT Tech Review        | https://www.technologyreview.com/topic/artificial-intelligence/feed
+VentureBeat AI         | https://venturebeat.com/category/ai/feed/
+HN: AI agents          | https://hnrss.org/newest?q=AI+agent&points=30
+HN: vibe coding        | https://hnrss.org/newest?q=vibe+coding&points=20
