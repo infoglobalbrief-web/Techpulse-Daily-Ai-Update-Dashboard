@@ -29,4 +29,3 @@ tumhara dashboard (GitHub Pages par) apne aap update kar deta hai. Telegram ki z
 ## Customize
 `feeds.txt` (sources), `alert.py` ke `KEYWORDS` (scoring), workflow mein `TOP_N`, `LOOKBACK_HOURS`.
 Local test: `python build_dashboard.py` phir `docs/index.html` browser mein kholo.
-"# Techpulse-Daily-Ai-Update-Dashboard" 

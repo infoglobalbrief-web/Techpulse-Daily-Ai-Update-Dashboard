@@ -2,131 +2,154 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>TechPulse – Daily Tech Alert Dashboard</title>
-<meta name="claude:search" content="A reading dashboard of daily tech updates on AI agents, coding tools, web and app development, and security. Browse, search and filter updates, open a brief with key facts, what to verify before posting, and source links. Mark items read or saved. Looks like a news wire desk with a list and a reading pane. Similar to a personal news reader or RSS inbox.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TechPulse – Daily Tech & AI Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f6f8;--panel:#fff;--ink:#14181f;--muted:#5d6675;--line:#dfe3ea;--accent:#2540d9;--ok:#1c7a4b;--warn:#a15c00;--info:#4b5a78;--sel:#eef1fd;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1319;--panel:#171c24;--ink:#e8ebf0;--muted:#9aa4b5;--line:#2a313c;--accent:#8da2ff;--ok:#5fcf96;--warn:#e8a64a;--info:#a2b0cc;--sel:#1d2538;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f1319;--panel:#171c24;--ink:#e8ebf0;--muted:#9aa4b5;--line:#2a313c;--accent:#8da2ff;--ok:#5fcf96;--warn:#e8a64a;--info:#a2b0cc;--sel:#1d2538;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
+:root{--bg:#f3f5fb;--p:#fff;--p2:#f7f8fd;--ink:#0f1424;--mu:#667089;--ln:#e2e6f1;--ac:#5b5bf0;--ac2:#a14df0;--glow:rgba(91,91,240,.12);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#090c14;--p:#111624;--p2:#0d121e;--ink:#e9edf8;--mu:#8e98b3;--ln:#1f2738;--ac:#7c83ff;--ac2:#c06bff;--glow:rgba(124,131,255,.16);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#090c14;--p:#111624;--p2:#0d121e;--ink:#e9edf8;--mu:#8e98b3;--ln:#1f2738;--ac:#7c83ff;--ac2:#c06bff;--glow:rgba(124,131,255,.16);color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "IBM Plex Sans",system-ui,sans-serif}
-button,input{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 40px}
-h1{font:600 28px/1.15 Newsreader,Georgia,serif;margin:0}
-.sub{color:var(--muted);margin:4px 0 0}
-.counts{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 0;color:var(--muted);font-size:14px}
-.counts b{color:var(--ink);font-weight:600}
-.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:18px 0 14px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.tabs{display:flex;gap:4px;flex-wrap:wrap}
-.tab,.tog,.btn{background:none;border:1px solid transparent;border-radius:6px;padding:6px 11px;cursor:pointer;color:var(--muted)}
-.tab[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.tog{border-color:var(--line)}
-.tog[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
-.btn{border-color:var(--line);color:var(--ink)}
-.btn:hover,.tab:hover{background:var(--sel)}
-#q{flex:1;min-width:180px;max-width:300px;margin-left:auto;padding:7px 11px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
-.app{display:grid;grid-template-columns:minmax(300px,410px) 1fr;gap:20px;align-items:start}
-ul{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-li+li{border-top:1px solid var(--line)}
-.row{display:block;width:100%;text-align:left;background:none;border:0;border-left:4px solid var(--info);padding:13px 14px;cursor:pointer}
-.row.ok{border-left-color:var(--ok)}.row.rep{border-left-color:var(--warn)}
-.row[aria-current=true]{background:var(--sel)}
-.row .t{font-weight:500;line-height:1.35}
-.row.read .t{font-weight:400;color:var(--muted)}
-.row .m{display:flex;gap:12px;color:var(--muted);font-size:13px;margin-top:5px}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:7px}
-.row.read .dot{visibility:hidden}
-.pane{position:sticky;top:12px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:24px 26px;max-height:calc(100dvh - 24px);overflow:auto}
-.pane h2{font:600 26px/1.2 Newsreader,Georgia,serif;margin:6px 0 10px}
-.meta{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:14px;align-items:center}
-.chip{font-weight:600;padding:2px 9px;border-radius:99px;border:1px solid currentColor;font-size:13px}
-.chip.ok{color:var(--ok)}.chip.rep{color:var(--warn)}.chip.ven,.chip.pre,.chip.auto{color:var(--info)}
-.pane h3{font-size:15px;margin:22px 0 8px}
-.pane ul{background:none;border:0;border-radius:0;list-style:disc;padding-left:20px}
-.pane li{border:0;margin:5px 0}
-.verify{border-left:4px solid var(--warn);background:var(--sel);padding:4px 16px 8px;border-radius:0 6px 6px 0;margin-top:22px}
-.verify h3{margin-top:12px}
-.src a{color:var(--accent);overflow-wrap:anywhere}
-.acts{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}
-.empty{padding:28px 18px;color:var(--muted)}
-.close{display:none}
-@media (max-width:820px){
-.app{grid-template-columns:1fr}
-.pane{display:none}
-.pane.open{display:block;position:fixed;inset:0;z-index:5;max-height:none;border-radius:0;border:0;padding:calc(18px + env(safe-area-inset-top,0px)) 18px calc(24px + env(safe-area-inset-bottom,0px))}
-.close{display:inline-block}
-#q{max-width:none;margin-left:0}
+body{margin:0;background:var(--bg) radial-gradient(900px 400px at 10% -5%,var(--glow),transparent);color:var(--ink);font:14.5px/1.55 "Plus Jakarta Sans",system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.shell{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:20px 14px;background:var(--p2);border-right:1px solid var(--ln)}
+.brand{font-weight:800;font-size:20px;display:flex;gap:10px;align-items:center;padding:4px 10px 18px}
+.logo{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--ac),var(--ac2));display:grid;place-items:center;color:#fff;font-size:16px}
+.sec{font-size:12px;font-weight:700;color:var(--mu);padding:16px 10px 6px}
+.nv{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;border-radius:9px;padding:8px 10px;color:var(--mu);font-weight:500}
+.nv:hover{background:var(--glow);color:var(--ink)}
+.nv.on{background:linear-gradient(90deg,var(--glow),transparent);color:var(--ink);font-weight:700;box-shadow:inset 3px 0 var(--ac)}
+.nv i{width:9px;height:9px;border-radius:50%;background:hsl(var(--h) 80% 60%);flex:none}
+.nv b{margin-left:auto;font-size:12px;background:var(--p);border:1px solid var(--ln);padding:0 8px;border-radius:99px;font-weight:600}
+main{padding:20px 28px 48px;min-width:0;max-width:1100px}
+.top{display:flex;gap:10px;align-items:center}
+#menu{display:none}
+.ib{background:var(--p);border:1px solid var(--ln);border-radius:10px;padding:9px 12px}
+#q{flex:1;background:var(--p);border:1px solid var(--ln);border-radius:10px;padding:10px 14px}
+h1{font-size:30px;line-height:1.15;margin:22px 0 4px;font-weight:800;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mu);margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.st{background:var(--p);border:1px solid var(--ln);border-radius:14px;padding:14px 16px}
+.st b{display:block;font-size:26px;font-weight:800;line-height:1.1}.st span{color:var(--mu);font-size:13px}
+.tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:6px}
+.tc{text-align:left;background:linear-gradient(160deg,var(--glow),transparent),var(--p);border:1px solid var(--ln);border-radius:14px;padding:14px}
+.tc:hover{border-color:var(--ac)}
+.tc em{font-style:normal;font-weight:800;color:var(--ac);font-size:13px}
+.tc div{font-weight:600;margin-top:4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+h2.hd{font-size:15px;margin:22px 0 10px;display:flex;gap:10px;align-items:center}
+.fl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0 4px;padding:10px 0;position:sticky;top:0;background:var(--bg);z-index:3}
+.ch{background:var(--p);border:1px solid var(--ln);border-radius:99px;padding:6px 13px;color:var(--mu);font-weight:500}
+.ch.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+.fl input[type=date],.fl select{background:var(--p);border:1px solid var(--ln);border-radius:10px;padding:6px 10px}
+.sp{flex:1}
+.card{background:var(--p);border:1px solid var(--ln);border-radius:14px;padding:16px 18px;margin-bottom:12px;transition:.15s}
+.card:hover{border-color:var(--ac);transform:translateY(-1px)}
+.cm{display:flex;gap:10px;align-items:center;color:var(--mu);font-size:13px;flex-wrap:wrap}
+.pill{font-weight:700;font-size:12px;padding:3px 10px;border-radius:99px;background:hsl(var(--h) 85% 60%/.16);color:hsl(var(--h) 80% 60%)}
+.ct{font-size:17px;line-height:1.35;margin:8px 0 6px;font-weight:700}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ac);margin-right:8px}
+.card.rd .ct{font-weight:600;color:var(--mu)}.card.rd .dot{display:none}
+.cs{margin:0;color:var(--mu);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card.ex .cs{-webkit-line-clamp:unset;display:block}
+.dt{margin-top:12px;display:grid;gap:10px}
+.bx{background:var(--p2);border:1px solid var(--ln);border-radius:10px;padding:10px 14px}
+.bx b{display:block;font-size:12px;color:var(--ac);margin-bottom:2px}
+.bx.w{border-left:3px solid #e8a64a}.bx.w b{color:#e8a64a}
+.ca{display:flex;gap:8px;margin-top:14px;align-items:center}
+.ca button,.ca a{background:none;border:1px solid var(--ln);border-radius:9px;padding:6px 12px;color:var(--ink);text-decoration:none;font-weight:600;font-size:13px}
+.ca .pr{background:linear-gradient(90deg,var(--ac),var(--ac2));border:0;color:#fff}
+.sv.on{color:#f5b301;border-color:#f5b301}
+.dh{margin:26px 0 10px;font-weight:800;font-size:14px;color:var(--mu)}
+.em{padding:40px;text-align:center;color:var(--mu);background:var(--p);border:1px dashed var(--ln);border-radius:14px}
+@media (max-width:900px){
+.shell{grid-template-columns:1fr}
+aside{position:fixed;z-index:9;width:270px;transform:translateX(-105%);transition:.2s}
+aside.open{transform:none;box-shadow:0 0 0 100vmax rgba(0,0,0,.5)}
+#menu{display:block}main{padding:14px 14px 40px}.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:24px}
 }
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-<h1>TechPulse</h1>
-<p class="sub">Daily tech updates for web, app, AI agents aur automation. Last updated __UPDATED__.</p>
-<div class="counts" id="counts"></div>
-</header>
-<div class="bar">
-<div class="tabs" id="tabs"></div>
-<button class="tog" id="tUnread" aria-pressed="false">Unread only</button>
-<button class="tog" id="tSaved" aria-pressed="false">Saved</button>
-<input id="q" type="search" placeholder="Search updates" aria-label="Search updates">
-<button class="btn" id="allRead">Mark all read</button>
-</div>
-<div class="app">
-<ul id="list"></ul>
-<article class="pane" id="pane" aria-live="polite"></article>
-</div>
+<div class="shell">
+<aside id="side">
+<div class="brand"><span class="logo">📡</span>TechPulse</div>
+<nav id="views"></nav>
+<div class="sec">Categories</div>
+<nav id="cats"></nav>
+</aside>
+<main>
+<div class="top"><button class="ib" id="menu" aria-label="Menu">Menu</button><input id="q" type="search" placeholder="Search updates, sources, topics" aria-label="Search"><button class="ib" id="theme">Theme</button></div>
+<h1>Tech &amp; AI <span>Intelligence Feed</span></h1>
+<p class="sub">AI agents, models, coding tools, web aur app dev. Last updated __UPDATED__.</p>
+<div class="stats" id="stats"></div>
+<div id="trend"></div>
+<div class="fl" id="fl"></div>
+<div id="feed"></div>
+</main>
 </div>
 <script>
 const DATA=/*DATA*/[];
-const CATS=["All",...[...new Set(DATA.map(x=>x.cat))].sort()];
-let mem={read:{},saved:{}},st={cat:"All",q:"",unread:false,saved:false,sel:null};
-try{const m=JSON.parse(localStorage.getItem("techpulse:v1"));if(m&&m.read&&m.saved)mem=m}catch(e){}
+const ORDER=["AI Agents","AI Models & LLMs","AI Coding Tools","AI Automation","Gen AI (Image/Video/Voice)","AI Research","Web Dev","App Dev","Cloud & DevOps","Security","Commerce & Fintech","Tech News"];
+const IST="Asia/Kolkata",DAY=864e5;
+const day=t=>new Date(t).toLocaleDateString("en-CA",{timeZone:IST});
+const TODAY=day(Date.now()),YEST=day(Date.now()-DAY),W7=day(Date.now()-6*DAY);
+const hue=c=>{const i=ORDER.indexOf(c);return ((i<0?ORDER.length:i)*47+210)%360};
+DATA.forEach(x=>{x._day=day(x.d);x.sc=x.sc||1});
+let mem={read:{},saved:{}},th=null;
+try{const m=JSON.parse(localStorage.getItem("techpulse:v2"));if(m&&m.read&&m.saved)mem=m;th=localStorage.getItem("techpulse:theme")}catch(e){}
+if(th)document.documentElement.dataset.theme=th;
+const st={view:"all",cat:"All",range:"all",date:"",sort:"new",q:"",open:null};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function persist(){try{localStorage.setItem("techpulse:v1",JSON.stringify(mem))}catch(e){}}
-function shown(){const q=st.q.toLowerCase();return DATA.filter(x=>(st.cat==="All"||x.cat===st.cat)&&(!st.unread||!mem.read[x.id])&&(!st.saved||mem.saved[x.id])&&(!q||(x.t+" "+x.sum+" "+(x.f||[]).join(" ")).toLowerCase().includes(q))).sort((a,b)=>b.d.localeCompare(a.d))}
+const safe=u=>/^https?:\/\//.test(u)?u:"#";
+const save=()=>{try{localStorage.setItem("techpulse:v2",JSON.stringify(mem))}catch(e){}};
+function inRange(x){const d=x._day;return st.range==="all"||(st.range==="today"&&d===TODAY)||(st.range==="yest"&&d===YEST)||(st.range==="7d"&&d>=W7)||(st.range==="date"&&d===st.date)}
+function base(){const q=st.q.toLowerCase();return DATA.filter(x=>inRange(x)&&(st.view==="all"||(st.view==="unread"&&!mem.read[x.id])||(st.view==="saved"&&mem.saved[x.id]))&&(!q||(x.t+" "+x.sum+" "+x.sl+" "+x.cat+" "+(x.why||"")).toLowerCase().includes(q)))}
+function nav(label,on,attr,n,h){return `<button class="nv ${on?"on":""}" ${attr}>${h!=null?`<i style="--h:${h}"></i>`:""}${esc(label)}<b>${n}</b></button>`}
+function card(x){
+const o=st.open===x.id,t=new Date(x.d).toLocaleTimeString("en-IN",{timeZone:IST,hour:"numeric",minute:"2-digit"});
+const src=safe((x.src&&x.src[0]&&x.src[0][1])||"#");
+return `<article class="card ${mem.read[x.id]?"rd":""} ${o?"ex":""}" id="c-${x.id}"><div class="cm"><span class="pill" style="--h:${hue(x.cat)}">${esc(x.cat)}</span><span>${esc(x.sl)}</span><span>${esc(x.dl)}, ${t}</span><span class="sp"></span><button class="ca sv ${mem.saved[x.id]?"on":""}" style="padding:2px 10px;border:1px solid var(--ln);background:none;border-radius:8px" data-a="save" data-id="${x.id}">${mem.saved[x.id]?"★ Saved":"☆ Save"}</button></div>
+<h3 class="ct"><span class="dot"></span>${esc(x.t)}</h3><p class="cs">${esc(x.sum)}</p>
+${o?`<div class="dt">${x.why?`<div class="bx"><b>Why it matters</b>${esc(x.why)}</div>`:""}${x.angle?`<div class="bx"><b>Video angle</b>${esc(x.angle)}</div>`:""}${x.f?`<div class="bx"><b>Key facts</b>${x.f.map(i=>esc(i)).join("<br>")}</div>`:""}<div class="bx w"><b>Verify before you post</b>${esc((x.v||["Ye automatically collect hui update hai. Original source kholkar details verify karo."]).join(" "))}</div></div>`:""}
+<div class="ca"><button data-a="open" data-id="${x.id}">${o?"Show less":"Read details"}</button><a class="pr" href="${src}" target="_blank" rel="noopener noreferrer" data-a="src" data-id="${x.id}">Open source</a></div></article>`}
 function render(){
-const un=DATA.filter(x=>!mem.read[x.id]).length,sv=DATA.filter(x=>mem.saved[x.id]).length,sources=new Set(DATA.flatMap(x=>x.src.map(s=>s[0]))).size;
-$("counts").innerHTML=`<span><b>${DATA.length}</b> updates</span><span><b>${un}</b> unread</span><span><b>${sv}</b> saved</span><span><b>${sources}</b> sources linked</span>`;
-$("tabs").innerHTML=CATS.map(c=>`<button class="tab" aria-pressed="${st.cat===c}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
-$("tUnread").setAttribute("aria-pressed",st.unread);$("tSaved").setAttribute("aria-pressed",st.saved);
-const L=shown();
-$("list").innerHTML=L.length?L.map(x=>`<li><button class="row ${x.s==="ok"?"ok":x.s==="rep"?"rep":""} ${mem.read[x.id]?"read":""}" data-id="${x.id}" aria-current="${st.sel===x.id}"><div class="t"><span class="dot"></span>${esc(x.t)}</div><div class="m"><span>${esc(x.dl)}</span><span>${esc(x.cat)}</span><span>${esc(x.sl)}</span></div></button></li>`).join(""):`<li class="empty">Is filter mein koi update nahi mila. Filters hata kar dekho.</li>`;
-pane();
-}
-function pane(){
-const p=$("pane"),x=DATA.find(d=>d.id===st.sel);
-if(!x){p.classList.remove("open");p.innerHTML=`<p class="empty">Padhne ke liye list se koi update chuno.</p>`;return}
-p.classList.add("open");
-p.innerHTML=`<button class="btn close" id="back">Back to list</button>
-<div class="meta"><span class="chip ${x.s}">${esc(x.sl)}</span><span>${esc(x.dl)}</span><span>${esc(x.cat)}</span></div>
-<h2>${esc(x.t)}</h2><p>${esc(x.sum)}</p>
-${x.why?`<h3>Why it matters</h3><p>${esc(x.why)}</p>`:""}${x.angle?`<h3>Video angle</h3><p>${esc(x.angle)}</p>`:""}${x.f?`<h3>Key facts</h3><ul>${x.f.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>`:""}
-<div class="verify"><h3>Verify before you post</h3><ul>${(x.v||["Ye automatically collect hui update hai. Original source kholkar details verify karo."]).map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>
-<h3>Sources</h3><ul class="src">${x.src.map(s=>`<li><a href="${esc(s[1])}" target="_blank" rel="noopener noreferrer">${esc(s[0])}</a></li>`).join("")}</ul>
-<div class="acts"><button class="btn" id="sv">${mem.saved[x.id]?"Remove from saved":"Save for later"}</button><button class="btn" id="unr">Mark as unread</button></div>`;
+const b=base(),c0=b.length;
+const cnt={};b.forEach(x=>cnt[x.cat]=(cnt[x.cat]||0)+1);
+const cats=[...new Set([...ORDER,...DATA.map(x=>x.cat)])].filter(c=>DATA.some(x=>x.cat===c));
+const un=DATA.filter(x=>!mem.read[x.id]).length,sv=DATA.filter(x=>mem.saved[x.id]).length;
+$("views").innerHTML=nav("All updates",st.view==="all","data-v=all",DATA.length)+nav("Unread",st.view==="unread","data-v=unread",un)+nav("Saved",st.view==="saved","data-v=saved",sv);
+$("cats").innerHTML=nav("All categories",st.cat==="All","data-c=All",c0)+cats.map(c=>nav(c,st.cat===c,`data-c="${esc(c)}"`,cnt[c]||0,hue(c))).join("");
+$("stats").innerHTML=[[DATA.filter(x=>x._day===TODAY).length,"Updates today"],[un,"Unread"],[sv,"Saved"],[new Set(DATA.map(x=>x.sl)).size,"Sources"]].map(s=>`<div class="st"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
+const recent=DATA.filter(x=>x._day>=YEST).length?DATA.filter(x=>x._day>=YEST):DATA;
+const top=[...recent].sort((a,b)=>b.sc-a.sc||b.d.localeCompare(a.d)).slice(0,4);
+$("trend").innerHTML=top.length?`<h2 class="hd">Trending now</h2><div class="tr">${top.map((x,i)=>`<button class="tc" data-a="jump" data-id="${x.id}"><em>#${i+1} ${esc(x.cat)}</em><div>${esc(x.t)}</div></button>`).join("")}</div>`:"";
+const R=[["all","All time"],["today","Today"],["yest","Yesterday"],["7d","Last 7 days"]];
+$("fl").innerHTML=R.map(r=>`<button class="ch ${st.range===r[0]?"on":""}" data-r="${r[0]}">${r[1]}</button>`).join("")+`<input type="date" id="dp" value="${st.date}" aria-label="Pick a date">`+`<span class="sp"></span><select id="so" aria-label="Sort"><option value="new" ${st.sort==="new"?"selected":""}>Newest first</option><option value="hot" ${st.sort==="hot"?"selected":""}>Most relevant</option></select><button class="ch" data-a="allread">Mark all read</button>`;
+let L=b.filter(x=>st.cat==="All"||x.cat===st.cat);
+if(!L.length){$("feed").innerHTML=`<div class="em">Is filter mein koi update nahi mila. Date ya category badal kar dekho.</div>`;return}
+if(st.sort==="hot"){L.sort((a,b)=>b.sc-a.sc||b.d.localeCompare(a.d));$("feed").innerHTML=L.map(card).join("")}
+else{L.sort((a,b)=>b.d.localeCompare(a.d));let h="",last="";for(const x of L){if(x._day!==last){last=x._day;const n=L.filter(y=>y._day===last).length;const lab=last===TODAY?"Today":last===YEST?"Yesterday":new Date(last+"T12:00:00").toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});h+=`<div class="dh">${lab} <span style="font-weight:500">(${n} updates)</span></div>`}h+=card(x)}$("feed").innerHTML=h}
 }
 document.addEventListener("click",e=>{
-const t=e.target.closest("button");if(!t)return;
-if(t.dataset.c){st.cat=t.dataset.c;render()}
-else if(t.dataset.id){st.sel=t.dataset.id;mem.read[st.sel]=1;persist();render();if(innerWidth>820)$("pane").scrollTop=0}
-else if(t.id==="tUnread"){st.unread=!st.unread;render()}
-else if(t.id==="tSaved"){st.saved=!st.saved;render()}
-else if(t.id==="allRead"){DATA.forEach(x=>mem.read[x.id]=1);persist();render()}
-else if(t.id==="back"){st.sel=null;render()}
-else if(t.id==="sv"){mem.saved[st.sel]=mem.saved[st.sel]?0:1;persist();render()}
-else if(t.id==="unr"){mem.read[st.sel]=0;st.sel=null;persist();render()}
+const t=e.target.closest("button,a");if(!t)return;const d=t.dataset,id=d.id;
+if(d.v){st.view=d.v;$("side").classList.remove("open");render()}
+else if(d.c){st.cat=d.c;$("side").classList.remove("open");render()}
+else if(d.r){st.range=d.r;st.date="";render()}
+else if(d.a==="save"){mem.saved[id]=mem.saved[id]?0:1;save();render()}
+else if(d.a==="open"){st.open=st.open===id?null:id;if(st.open)mem.read[id]=1;save();render()}
+else if(d.a==="src"){mem.read[id]=1;save();setTimeout(render,50)}
+else if(d.a==="allread"){DATA.forEach(x=>mem.read[x.id]=1);save();render()}
+else if(d.a==="jump"){Object.assign(st,{view:"all",cat:"All",range:"all",date:"",q:"",open:id});$("q").value="";mem.read[id]=1;save();render();const el=$("c-"+id);if(el)el.scrollIntoView({behavior:"smooth",block:"center"})}
+else if(t.id==="menu")$("side").classList.toggle("open");
+else if(t.id==="theme"){const n=(document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))==="dark"?"light":"dark";document.documentElement.dataset.theme=n;try{localStorage.setItem("techpulse:theme",n)}catch(x){}}
 });
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&st.sel&&innerWidth<=820){st.sel=null;render()}});
+document.addEventListener("change",e=>{if(e.target.id==="dp"){st.date=e.target.value;st.range=st.date?"date":"all";render()}else if(e.target.id==="so"){st.sort=e.target.value;render()}});
 $("q").addEventListener("input",e=>{st.q=e.target.value;render()});
 render();
 </script>

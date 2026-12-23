@@ -8,11 +8,17 @@ import alert
 ROOT = Path(__file__).resolve().parent
 IST = timezone(timedelta(hours=5, minutes=30))
 CATS = [
-    ("Security", r"security|vulnerab|breach|attack|malware|exploit|prompt injection|ransom"),
-    ("Commerce", r"checkout|payment|shopping|commerce|wallet|retail"),
-    ("AI Agents", r"agent|mcp|model context protocol|automation|n8n|workflow|a2ui"),
-    ("Coding Tools", r"copilot|codex|claude|cursor|vibe coding|coding|llm|openai|gemini|anthropic|chatgpt"),
-    ("Web & App Dev", r"react|next\.?js|flutter|android|ios|swift|javascript|typescript|supabase|firebase|vercel|frontend|web|app"),
+    ("Security", r"security|vulnerab|breach|attack|malware|exploit|ransom|prompt injection|cve"),
+    ("AI Automation", r"automation|n8n|zapier|workflow|no-code|low-code|rpa"),
+    ("AI Agents", r"agent|mcp|model context protocol|a2ui"),
+    ("AI Coding Tools", r"copilot|codex|claude code|cursor|vibe coding|coding|code review|windsurf|devin|ide\b"),
+    ("Gen AI (Image/Video/Voice)", r"image generation|video generation|text-to-|diffusion|midjourney|sora|veo|voice|tts|generative"),
+    ("AI Research", r"paper|arxiv|study|benchmark|research|mathematic"),
+    ("AI Models & LLMs", r"llm|gpt|gemini|claude|llama|mistral|deepseek|openai|anthropic|model|chatbot|chatgpt|ai\b"),
+    ("App Dev", r"android|ios|flutter|swift|kotlin|mobile|app store|react native"),
+    ("Web Dev", r"react|next\.?js|javascript|typescript|css|html|frontend|web|vercel|node|browser|api"),
+    ("Cloud & DevOps", r"cloud|aws|azure|kubernetes|docker|devops|cloudflare|serverless|database|postgres|supabase|firebase"),
+    ("Commerce & Fintech", r"checkout|payment|shopping|commerce|wallet|retail|fintech|bank"),
 ]
 
 
@@ -44,6 +50,9 @@ def main():
     store = {}
     if path.exists():
         store = {x["id"]: x for x in json.loads(path.read_text(encoding="utf-8"))}
+    for x in store.values():  # purane items ko naye categories mein dalo
+        x["cat"] = classify(x["t"] + " " + x["sum"])
+        x.setdefault("sc", 1)
     for i, it in enumerate(items):
         pub = it["published"]
         rec = {
@@ -51,7 +60,8 @@ def main():
             "cat": classify(it["title"] + " " + it["summary"]),
             "t": it["title"], "d": pub.isoformat(timespec="minutes"),
             "dl": f"{pub.astimezone(IST).day} {pub.astimezone(IST):%b %Y}",
-            "s": "auto", "sl": it["source"], "sum": it["summary"][:280],
+            "s": "auto", "sl": it["source"], "sc": it["score"],
+            "sum": (it["summary"][:280].rsplit(" ", 1)[0] + "…") if len(it["summary"]) > 280 else it["summary"],
             "src": [[it["source"], it["link"]]],
         }
         n = notes.get(i, {})
