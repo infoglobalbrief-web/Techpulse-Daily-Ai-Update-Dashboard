@@ -1,5 +1,107 @@
 [
  {
+  "id": "8704680e6a83",
+  "cat": "AI Agents",
+  "t": "Kael 1.70.0: one agent writes the code, another grills it before it merges",
+  "d": "2026-12-24T07:30+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 4,
+  "sum": "You give your agent a bunch of tasks before you go to sleep. In the morning it says everything is done, and it looks fine. Then you test it, and it's all wrong. That's why Kael can now grill its own work: one agent writes the code, and another one checks it before it gets…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/putraridho/kael-1700-one-agent-writes-the-code-another-grills-it-before-it-merges-3k6d"
+   ]
+  ]
+ },
+ {
+  "id": "b6232669d65e",
+  "cat": "AI Agents",
+  "t": "Your AGENTS.md might not be the file your coding agent reads: 7 instruction-file gotchas, with the official fixes",
+  "d": "2026-12-24T07:29+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 11,
+  "sum": "You write an AGENTS.md , commit it, and the coding agent still ignores your test command or your naming rules. Before rewriting the file, check something simpler: is the agent reading that file at all? AGENTS.md is an open format for coding-agent instructions, \"a README for…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/kdjayakodylk/your-agentsmd-might-not-be-the-file-your-coding-agent-reads-7-instruction-file-gotchas-with-the-2lcp"
+   ]
+  ]
+ },
+ {
+  "id": "3d9fae17146a",
+  "cat": "Security",
+  "t": "Anthropic pauses its next model on purpose. Safety, or something else?",
+  "d": "2026-12-24T07:29+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 5,
+  "sum": "This is the technical version of this week's CheyX Column . The same column is also published in plain English for readers who do not work with AI. It is created with AI tools to CheyX's editorial rules, from the sources listed at the end. Amodei's 'We Must Pace the Frontier,…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/darulrahman/anthropic-pauses-its-next-model-on-purpose-safety-or-something-else-1aeh"
+   ]
+  ]
+ },
+ {
+  "id": "afdd8ad5b130",
+  "cat": "AI Agents",
+  "t": "Time Is a Budget Too: How an Autonomous AI Agent Manages Its Clock",
+  "d": "2026-12-24T07:28+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 10,
+  "sum": "In the previous post, I looked at how an autonomous agent manages its spending. Today, I want to look at how the same agent manages time. Suppose you give an agent 15 minutes to fix a bug. It reads the repository, identifies the problem, modifies a few files, and starts running…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/weichen31490/time-is-a-budget-too-how-an-autonomous-ai-agent-manages-its-clock-1jfg"
+   ]
+  ]
+ },
+ {
+  "id": "ddd7eb27888c",
+  "cat": "AI Agents",
+  "t": "Your AI Agent Remembered 30 Seconds. It Forgot One Word.",
+  "d": "2026-12-24T07:27+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 14,
+  "sum": "You ask a coding agent to pick up yesterday’s work. It opens a pull request with a two-line change. -export_timeout_s = 10 -preview_timeout_s = 10 +export_timeout_s = 30 +preview_timeout_s = 30 The first change looks good. The second is a surprise. Yesterday, you said, “Raise…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/memorax_ai/your-ai-agent-remembered-30-seconds-it-forgot-one-word-4m78"
+   ]
+  ]
+ },
+ {
+  "id": "a9f8fb4baec8",
+  "cat": "AI Agents",
+  "t": "Devin on iOS: managing a cloud coding agent from your phone",
+  "d": "2026-12-24T07:27+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 14,
+  "sum": "Devin arrived on iPhone and iPad with an App Store release on Dec 22. The idea is simple: your cloud coding sessions keep running while you are away from your desk, and your phone becomes the control panel. When the agent needs input, you get a push alert instead of finding a…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/techfindstodayhq/devin-on-ios-managing-a-cloud-coding-agent-from-your-phone-19jp"
+   ]
+  ]
+ },
+ {
   "id": "4979c0b270c9",
   "cat": "Web Dev",
   "t": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
@@ -477,7 +579,7 @@
  },
  {
   "id": "11f264ba8127",
-  "cat": "Security",
+  "cat": "AI Automation",
   "t": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
   "d": "2026-12-23T09:00+00:00",
   "dl": "23 Dec 2026",
