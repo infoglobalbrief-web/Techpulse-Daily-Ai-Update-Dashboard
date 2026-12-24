@@ -52,6 +52,16 @@ KEYWORDS = {
     "frontend": 1, "core web vitals": 3, "app store": 2, "api": 1,
     # Security
     "prompt injection": 3, "vulnerability": 1, "security": 1,
+    "ransomware": 1, "breach": 1, "malware": 1,
+    # Gen AI, research, models
+    "generative": 2, "image generation": 2, "video generation": 2,
+    "midjourney": 2, "sora": 2, "veo": 2, "diffusion": 1, "text-to-speech": 1,
+    "voice": 1, "arxiv": 2, "benchmark": 1, "research": 1, "gpt": 2,
+    "llama": 2, "mistral": 2, "deepseek": 2, "open source": 1, "ai": 1,
+    # Cloud, DevOps, mobile, payments
+    "cloud": 1, "cloudflare": 1, "aws": 1, "azure": 1, "kubernetes": 1,
+    "docker": 1, "devops": 1, "serverless": 1, "database": 1, "postgres": 1,
+    "mobile": 1, "kotlin": 1, "payment": 1, "checkout": 1, "fintech": 1,
 }
 KEYWORD_PATTERNS = {
     k: re.compile(r"(?<!\w)" + re.escape(k) + r"(?!\w)") for k in KEYWORDS
