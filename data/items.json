@@ -1,5 +1,73 @@
 [
  {
+  "id": "ea6a2948bc08",
+  "cat": "AI Agents",
+  "t": "วิธีทำงานของผมตอนนี้: Claude Duet, MCPHub และ Mac mini ที่เปิดทิ้งไว้",
+  "d": "2026-12-24T07:41+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 4,
+  "sum": "สมมติว่าเมื่อคืนมี error เด้งขึ้นมา ตอนเช้าผมหยิบมือถือพิมพ์ถาม Claude ว่า \"เมื่อคืนมี error ใหม่ไหม\" มันก็ไปเปิดระบบเก็บ error ดูให้ ไล่ว่ามาจากตรงไหน แล้วกลับมาเล่าให้ฟัง ทั้งที่คอมผมยังไม่ได้เปิดเลย ตอนนี้ผมทำงานกับ AI ประมาณนี้ครับ ที่ทำแบบนี้ได้ก็เพราะมี Mac mini…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/pskclub/withiithamngaankhngphmtnnii-claude-duet-mcphub-aela-mac-mini-thiiepidthingaiw-5e2j"
+   ]
+  ]
+ },
+ {
+  "id": "f6548859767d",
+  "cat": "AI Agents",
+  "t": "How to Document API Pagination",
+  "d": "2026-12-24T07:40+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 15,
+  "sum": "With DocStar, documenting API pagination is a job you hand to your AI coding agent: it reads your list endpoints, writes down how paging works (the parameters, the next-page token, the end-of-list signal and the limits), and saves it as a draft in DocStar for you to review.…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/docstar_io/how-to-document-api-pagination-4i9d"
+   ]
+  ]
+ },
+ {
+  "id": "bd82fafbe23e",
+  "cat": "AI Agents",
+  "t": "Mudassir Junejo - Another SWE, Fine-Tuned Qwen3-1.7B On MegaBit Trajectories. Here Are The Numbers.",
+  "d": "2026-12-24T07:40+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 4,
+  "sum": "Mudassir Junejo is a software engineer working on agentic AI and LLMOps. He took the MegaBit dataset, fine-tuned Qwen3-1.7B on it, and sent me the results. What he ran Base model: unsloth/Qwen3-1.7B-unsloth-bnb-4bit . LoRA, rank 16, alpha 32, dropout 0, PEFT 0.22.0. All seven…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/sumama-jameel/mudassir-junejo-another-swe-fine-tuned-qwen3-17b-on-megabit-trajectories-here-are-the-numbers-57ci"
+   ]
+  ]
+ },
+ {
+  "id": "575a7e1e398b",
+  "cat": "AI Automation",
+  "t": "How I Split Daily Ops Between Two AI Agents (Without Burning Through My Quota)",
+  "d": "2026-12-24T07:38+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 13,
+  "sum": "Running repetitive daily operations with a single AI assistant sounds convenient until you hit two walls: context clutter and quota burn. Over the past few weeks, I split my daily workflow across two separate AI agents— Grok Bot for scheduled monitoring, browser/file automation,…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/guo_dong_gao/how-i-split-daily-ops-between-two-ai-agents-without-burning-through-my-quota-2ffc"
+   ]
+  ]
+ },
+ {
   "id": "8704680e6a83",
   "cat": "AI Agents",
   "t": "Kael 1.70.0: one agent writes the code, another grills it before it merges",
@@ -35,7 +103,7 @@
  },
  {
   "id": "3d9fae17146a",
-  "cat": "Security",
+  "cat": "AI Models & LLMs",
   "t": "Anthropic pauses its next model on purpose. Safety, or something else?",
   "d": "2026-12-24T07:29+00:00",
   "dl": "24 Dec 2026",
