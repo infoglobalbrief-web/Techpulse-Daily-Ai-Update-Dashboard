@@ -1,5 +1,277 @@
 [
  {
+  "id": "4979c0b270c9",
+  "cat": "Web Dev",
+  "t": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
+  "d": "2026-12-24T07:19+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 5,
+  "sum": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It supports React, Vue, Svelte and vanilla JavaScript. It is at version 0.0.3, so the…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "e4429cae4530",
+  "cat": "Security",
+  "t": "Cybercriminals find new ways to weaponize AI in Android malware",
+  "d": "2026-12-24T06:00+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 8,
+  "sum": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/"
+   ]
+  ]
+ },
+ {
+  "id": "efe381eb7233",
+  "cat": "AI Agents",
+  "t": "Healthcare has the worst record on identity recovery testing",
+  "d": "2026-12-24T05:30+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 8,
+  "sum": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/"
+   ]
+  ]
+ },
+ {
+  "id": "7857054aa29a",
+  "cat": "AI Agents",
+  "t": "A sonnet for another machine",
+  "d": "2026-12-24T02:13+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 4,
+  "sum": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 341 # Comments: 343",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+   ]
+  ]
+ },
+ {
+  "id": "216aba138742",
+  "cat": "AI Agents",
+  "t": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+  "d": "2026-12-23T22:00+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 8,
+  "sum": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck. By Mark Silvester",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "19a6bb80a1a9",
+  "cat": "AI Agents",
+  "t": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+  "d": "2026-12-23T21:00+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 8,
+  "sum": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms from a single source. By Sergio De Simone",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "c1e453e57e1d",
+  "cat": "AI Agents",
+  "t": "Vercel Drives are now accessible without a Sandbox",
+  "d": "2026-12-23T20:52+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 7,
+  "sum": "You can now read and write files in Vercel Drives without starting a sandbox.Access Files with the SDKUse the REST API, JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's possible to read and write…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox"
+   ]
+  ]
+ },
+ {
+  "id": "3ac06279d1ef",
+  "cat": "AI Agents",
+  "t": "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "d": "2026-12-23T19:56+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 10,
+  "sum": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 156 # Comments: 77",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+   ]
+  ]
+ },
+ {
+  "id": "cd2da7871ea3",
+  "cat": "AI Agents",
+  "t": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "d": "2026-12-23T18:51+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 13,
+  "sum": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+   ]
+  ]
+ },
+ {
+  "id": "f5c85fb931b0",
+  "cat": "Security",
+  "t": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+  "d": "2026-12-23T18:12+00:00",
+  "dl": "23 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 4,
+  "sum": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+   ]
+  ]
+ },
+ {
+  "id": "c5dd11cfe308",
+  "cat": "Security",
+  "t": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "d": "2026-12-23T16:43+00:00",
+  "dl": "23 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 5,
+  "sum": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+   ]
+  ]
+ },
+ {
+  "id": "6c0ddd2485f4",
+  "cat": "AI Models & LLMs",
+  "t": "This $99 phone has a vibe-codable OS",
+  "d": "2026-12-23T16:42+00:00",
+  "dl": "23 Dec 2026",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 3,
+  "sum": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux,…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+   ]
+  ]
+ },
+ {
+  "id": "57dfb3160acb",
+  "cat": "AI Research",
+  "t": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+  "d": "2026-12-23T16:24+00:00",
+  "dl": "23 Dec 2026",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 6,
+  "sum": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+   ]
+  ]
+ },
+ {
+  "id": "b7bac271ec0b",
+  "cat": "AI Agents",
+  "t": "MCP Observability now shows response sizes",
+  "d": "2026-12-23T15:39+00:00",
+  "dl": "23 Dec 2026",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 9,
+  "sum": "You can now see how much data your Model Context Protocol (MCP) server returns to clients in MCP Observability.An agent reads every response your MCP server returns, so large responses use up its context window. Previously, the MCP tab showed call volume, failures, and latency,…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes"
+   ]
+  ]
+ },
+ {
+  "id": "5998c93a595b",
+  "cat": "AI Models & LLMs",
+  "t": "Claude is refusing to do a ton of math now",
+  "d": "2026-12-23T15:30+00:00",
+  "dl": "23 Dec 2026",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 6,
+  "sum": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+   ]
+  ]
+ },
+ {
+  "id": "20ccfdd92c9f",
+  "cat": "AI Models & LLMs",
+  "t": "How we built Vercel Racing Club",
+  "d": "2026-12-23T14:47+00:00",
+  "dl": "23 Dec 2026",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 4,
+  "sum": "Vercel Racing Club (VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race.The drivers you compete against are the unusual part. Instead of racing other human players, you race against driver programs trained by AI models.Eight different models…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/blog/how-we-built-vercel-racing-club"
+   ]
+  ]
+ },
+ {
   "id": "9f39197d02a2",
   "cat": "AI Agents",
   "t": "AI Calling API: Add AI Phone Calls to Your CRM",
@@ -13,7 +285,8 @@
     "DEV (AI tag)",
     "https://dev.to/vocily_ai/ai-calling-api-add-ai-phone-calls-to-your-crm-1ig7"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "d0ba311349e9",
@@ -29,11 +302,12 @@
     "DEV (AI tag)",
     "https://dev.to/david050708/im-building-sos-a-skill-engineering-system-for-ai-agents-looking-for-beta-testers-961"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "dd328d109bc1",
-  "cat": "AI Agents",
+  "cat": "AI Automation",
   "t": "Generative AI Consulting: Comparing Enterprise Assistant Approaches",
   "d": "2026-12-23T13:48+00:00",
   "dl": "23 Dec 2026",
@@ -45,11 +319,12 @@
     "DEV (AI tag)",
     "https://dev.to/jasperstewart/generative-ai-consulting-comparing-enterprise-assistant-approaches-2a5c"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "4884571fb163",
-  "cat": "AI Agents",
+  "cat": "AI Automation",
   "t": "Automate B2B Lead Enrichment & Competitor Changelog Alerts in n8n + Claude MCP (No Proxies)",
   "d": "2026-12-23T13:46+00:00",
   "dl": "23 Dec 2026",
@@ -61,11 +336,12 @@
     "DEV (AI tag)",
     "https://dev.to/chenzhiwei951/automate-b2b-lead-enrichment-competitor-changelog-alerts-in-n8n-claude-mcp-no-proxies-181k"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "82b9cbd28c5a",
-  "cat": "Coding Tools",
+  "cat": "AI Coding Tools",
   "t": "I'm not a programmer, but I built a Claude Code plugin to stretch my $20 plan",
   "d": "2026-12-23T13:46+00:00",
   "dl": "23 Dec 2026",
@@ -77,7 +353,8 @@
     "DEV (AI tag)",
     "https://dev.to/thealexis25012/im-not-a-programmer-but-i-built-a-claude-code-plugin-to-stretch-my-20-plan-456n"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "499bcde2f682",
@@ -93,7 +370,8 @@
     "DEV (AI tag)",
     "https://dev.to/carson_white_52bb94614a48/coevon-let-anyone-run-large-codebases-safely-with-ai-zero-llm-map-scope-guard-4ken"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "9b271069d079",
@@ -109,17 +387,19 @@
     "DEV (AI tag)",
     "https://dev.to/ifarobi/how-to-publish-html-from-claude-to-a-live-link-with-an-mcp-server-35jk"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "21516a2f1bdc",
-  "cat": "Coding Tools",
+  "cat": "AI Coding Tools",
   "t": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
   "d": "2026-12-23T12:12+00:00",
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "InfoQ",
-  "sum": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier to block risky commands. It blocked 89 percent of planted dangerous commands in ",
+  "sc": 11,
+  "sum": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier to block risky commands. It blocked 89 percent of planted dangerous commands in…",
   "src": [
    [
     "InfoQ",
@@ -129,17 +409,35 @@
  },
  {
   "id": "1fee6f221105",
-  "cat": "Coding Tools",
+  "cat": "AI Coding Tools",
   "t": "Quoting Boris Cherny",
   "d": "2026-12-23T10:29+00:00",
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "Simon Willison",
-  "sum": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code",
+  "sc": 8,
+  "sum": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude…",
   "src": [
    [
     "Simon Willison",
     "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+   ]
+  ]
+ },
+ {
+  "id": "56b179f4e26e",
+  "cat": "Security",
+  "t": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+  "d": "2026-12-23T09:18+00:00",
+  "dl": "23 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 5,
+  "sum": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/"
    ]
   ]
  },
@@ -151,7 +449,8 @@
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "Help Net Security",
-  "sum": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauth",
+  "sc": 19,
+  "sum": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and…",
   "src": [
    [
     "Help Net Security",
@@ -161,13 +460,14 @@
  },
  {
   "id": "b4ed9f199fe4",
-  "cat": "Coding Tools",
+  "cat": "AI Models & LLMs",
   "t": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
   "d": "2026-12-23T09:00+00:00",
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "InfoQ",
-  "sum": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experim",
+  "sc": 6,
+  "sum": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the…",
   "src": [
    [
     "InfoQ",
@@ -183,7 +483,8 @@
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "InfoQ",
-  "sum": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and, fo",
+  "sc": 4,
+  "sum": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and,…",
   "src": [
    [
     "InfoQ",
@@ -199,7 +500,8 @@
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "Help Net Security",
-  "sum": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategie",
+  "sc": 7,
+  "sum": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their…",
   "src": [
    [
     "Help Net Security",
@@ -209,7 +511,7 @@
  },
  {
   "id": "1dbe473a8056",
-  "cat": "Coding Tools",
+  "cat": "AI Models & LLMs",
   "t": "Tell HN: Claude Is Stopping My Everything",
   "d": "2026-12-23T08:07+00:00",
   "dl": "23 Dec 2026",
@@ -221,7 +523,8 @@
     "Hacker News (100+ pts)",
     "https://news.ycombinator.com/item?id=51019938"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "27a15028cc56",
@@ -231,7 +534,8 @@
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "Help Net Security",
-  "sum": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security. Pietrabel",
+  "sc": 12,
+  "sum": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security.…",
   "src": [
    [
     "Help Net Security",
@@ -253,16 +557,35 @@
     "Help Net Security",
     "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/"
    ]
+  ],
+  "sc": 1
+ },
+ {
+  "id": "c68a595181fc",
+  "cat": "AI Models & LLMs",
+  "t": "datasette-export-database 0.3a3",
+  "d": "2026-12-22T23:57+00:00",
+  "dl": "23 Dec 2026",
+  "s": "auto",
+  "sl": "Simon Willison",
+  "sc": 4,
+  "sum": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+  "src": [
+   [
+    "Simon Willison",
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+   ]
   ]
  },
  {
   "id": "113e52f7f09e",
-  "cat": "Coding Tools",
+  "cat": "AI Models & LLMs",
   "t": "llm-anthropic 0.32",
   "d": "2026-12-22T23:53+00:00",
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "Simon Willison",
+  "sc": 7,
   "sum": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
   "src": [
    [
@@ -279,7 +602,8 @@
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "Vercel",
-  "sum": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing.For new teams, standard Vercel Agent pricing applies from the first investigation, whethe",
+  "sc": 6,
+  "sum": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing.For new teams, standard Vercel Agent pricing applies from the first investigation,…",
   "src": [
    [
     "Vercel",
@@ -295,7 +619,8 @@
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "Cloudflare Blog",
-  "sum": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature o",
+  "sc": 8,
+  "sum": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature…",
   "src": [
    [
     "Cloudflare Blog",
@@ -311,6 +636,7 @@
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "TechCrunch AI",
+  "sc": 10,
   "sum": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
   "src": [
    [
@@ -321,13 +647,14 @@
  },
  {
   "id": "17308d4c212a",
-  "cat": "Coding Tools",
+  "cat": "AI Research",
   "t": "Mathematicians challenge OpenAI to show its receipts",
   "d": "2026-12-22T19:54+00:00",
   "dl": "23 Dec 2026",
   "s": "auto",
   "sl": "The Verge AI",
-  "sum": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properl",
+  "sc": 5,
+  "sum": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even…",
   "src": [
    [
     "The Verge AI",
@@ -349,11 +676,12 @@
     "Cloudflare Blog",
     "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "b3b4b4f4d841",
-  "cat": "Coding Tools",
+  "cat": "AI Models & LLMs",
   "t": "Batch processing now available in beta on AI Gateway",
   "d": "2026-12-22T17:00+00:00",
   "dl": "22 Dec 2026",
@@ -365,7 +693,8 @@
     "Vercel",
     "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "8100670d07e3",
@@ -381,7 +710,8 @@
     "TechCrunch AI",
     "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "d06ce4079344",
@@ -397,7 +727,8 @@
     "TechCrunch AI",
     "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "76010dbfc003",
@@ -413,11 +744,12 @@
     "Stack Overflow Blog",
     "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "25a3e407cb94",
-  "cat": "Coding Tools",
+  "cat": "AI Coding Tools",
   "t": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
   "d": "2026-12-22T14:14+00:00",
   "dl": "22 Dec 2026",
@@ -429,7 +761,8 @@
     "InfoQ",
     "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "fb71c2f04f50",
@@ -445,11 +778,12 @@
     "InfoQ",
     "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "c0efd3bb69fc",
-  "cat": "Coding Tools",
+  "cat": "AI Models & LLMs",
   "t": "An update on OpenAI’s approach to safety cases",
   "d": "2026-12-22T12:00+00:00",
   "dl": "22 Dec 2026",
@@ -461,7 +795,8 @@
     "OpenAI News",
     "https://openai.com/index/openai-safety-cases-update"
    ]
-  ]
+  ],
+  "sc": 1
  },
  {
   "id": "70b5ea83de57",
@@ -477,6 +812,7 @@
     "InfoQ",
     "https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
    ]
-  ]
+  ],
+  "sc": 1
  }
 ]
