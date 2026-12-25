@@ -1,5 +1,362 @@
 [
  {
+  "id": "54968cc22aef",
+  "cat": "AI Automation",
+  "t": "How to Build an Automated AI Video & B2B Lead Generation Workflow in 2026 (Make vs. n8n)",
+  "d": "2026-12-25T07:51+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 11,
+  "sum": "Most solo founders and B2B teams trying to automate content and lead generation make the same mistake: they buy 6 disconnected AI subscriptions and still spend 15 hours a week copy-pasting between them. In this guide, I'll break down the exact modular workflow we use at AI…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/mjudy388/how-to-build-an-automated-ai-video-b2b-lead-generation-workflow-in-2026-make-vs-n8n-4je7"
+   ]
+  ]
+ },
+ {
+  "id": "862718754457",
+  "cat": "AI Coding Tools",
+  "t": "Was kostet es, Claude Code durch lokale Modelle zu ersetzen?",
+  "d": "2026-12-25T07:51+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 8,
+  "sum": "Was kostet es, Claude Code durch lokale Modelle zu ersetzen? Was kostet es, Claude Code durch lokale Modelle zu ersetzen? In diesem Beispiel kosten 100 abgeschlossene Coding-Aufgaben 22 US-Dollar pro Monat auf einem neuen Rechner oder 2 US-Dollar auf Hardware, die Sie bereits…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/emree_demir/was-kostet-es-claude-code-durch-lokale-modelle-zu-ersetzen-1d4b"
+   ]
+  ]
+ },
+ {
+  "id": "a3ea54714e98",
+  "cat": "AI Coding Tools",
+  "t": "Claude CodeのセッションをQwen Codeへ移行する方法",
+  "d": "2026-12-25T07:51+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 7,
+  "sum": "Claude Code のセッションを Qwen Code に移行するには、同じ Git チェックアウトをそのまま使い、Claude のトランスクリプトから短いハンドオフを書いて、そのディレクトリで Qwen を起動します。プロジェクトに長く適用したいルールは QWEN.md に書いてください。Qwen Code 0.31.0 には、Claude セッションを直接インポートするネイティブ機能はドキュメント上見当たりませんでした。 今すぐ Apidog を試す 隔離したホームディレクトリで、2行だけの合成トランスクリプトを Qwen…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/aakira/claude-codenosetusiyonwoqwen-codeheyi-xing-surufang-fa-5hif"
+   ]
+  ]
+ },
+ {
+  "id": "d2d3ab4123b5",
+  "cat": "AI Automation",
+  "t": "Industrial Network Time Display: 14-Digit LED Clock with NTP Synchronization for Factory Automation",
+  "d": "2026-12-25T07:51+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "Accurate time synchronization is a critical requirement in modern industrial environments. Manufacturing plants, production lines, and office facilities often rely on consistent timestamps for workforce coordination, production monitoring, attendance management, and operational…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/phuc_bachxuan/industrial-network-time-display-14-digit-led-clock-with-ntp-synchronization-for-factory-automation-3pe6"
+   ]
+  ]
+ },
+ {
+  "id": "53be945a8cf4",
+  "cat": "AI Coding Tools",
+  "t": "Cara Memigrasikan Semua Sesi Claude Code Antar Repositori dengan Rollback",
+  "d": "2026-12-25T07:50+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 9,
+  "sum": "Jawaban singkat. Untuk memigrasikan semua sesi Claude Code di beberapa repositori, daftar setiap transkrip yang dipertahankan, petakan ke checkout-nya, lalu bandingkan file yang memiliki ID sesi yang sama. Lanjutkan salinan kerja menggunakan path absolut di komputer tujuan.…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/walse/cara-memigrasikan-semua-sesi-claude-code-antar-repositori-dengan-rollback-4plp"
+   ]
+  ]
+ },
+ {
+  "id": "a6de7cf4f0e8",
+  "cat": "AI Agents",
+  "t": "BAZAAR: Tracing two opposing LLM agents with Sentry caught an ai@7 onSpanEnd bug, a 25% to 44% parser trap, and an 80% sampling drop",
+  "d": "2026-12-25T07:49+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 11,
+  "sum": "This is a submission for the Sentry Agent Tracing Challenge What I Built Same model ( gemini-3.1-flash-lite ). Same Lagos market stall. Four different harnesses around it. BAZAAR pits two opposing AI SDK v7 ( ai@7.1.5 ) tool-calling agents against each other across four Lagos…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/emarc99/bazaar-tracing-two-opposing-llm-agents-with-sentry-caught-an-ai7-onspanend-bug-a-25-to-44-5a7i"
+   ]
+  ]
+ },
+ {
+  "id": "c4d210b1c396",
+  "cat": "AI Coding Tools",
+  "t": "كم تبلغ تكلفة استبدال Claude Code بالنماذج المحلية؟",
+  "d": "2026-12-25T07:49+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 8,
+  "sum": "كم يكلّف استبدال Claude Code بالنماذج المحلية؟ في هذا المثال، تكلّف 100 مهمة برمجية مكتملة 22 دولارًا شهريًا على جهاز جديد، أو دولارين فقط على عتاد تملكه بالفعل . وتصل الخدمة المدفوعة حسب الاستخدام، التي تكلّف فعليًا 0.52 دولار لكل مهمة، إلى نقطة التعادل مع الجهاز الجديد عند 40…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/yusuf_khalidd/km-tblg-tklf-stbdl-claude-code-blnmdhj-lmhly-4o95"
+   ]
+  ]
+ },
+ {
+  "id": "61b2c0dddd69",
+  "cat": "AI Agents",
+  "t": "Your MCP Server Is a Public API. Secure It Like One.",
+  "d": "2026-12-25T07:48+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 6,
+  "sum": "Someone on your team wraps an internal API in an MCP server. It takes an afternoon. The assistant can now look up orders, and the demo goes well. Then the server moves from a laptop to a URL, and the question changes. Who can call it? For which customer? What happens when the…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/lokesh_b5f9a8c89a105beaf8/your-mcp-server-is-a-public-api-secure-it-like-one-4m7b"
+   ]
+  ]
+ },
+ {
+  "id": "b7a84a3be4d2",
+  "cat": "AI Automation",
+  "t": "I Built a 6-Agent Go-to-Market Workflow for Founders",
+  "d": "2026-12-25T07:47+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 7,
+  "sum": "When I asked coding agents for marketing help, the hard part was not producing a list of ideas. It was carrying product context from one decision to the next: who the product is for, which problem matters, how the offer is positioned and which channel deserves attention. I built…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/phaneendra_ganji/i-built-a-6-agent-go-to-market-workflow-for-founders-4fe3"
+   ]
+  ]
+ },
+ {
+  "id": "a60704b0693c",
+  "cat": "AI Agents",
+  "t": "Open-source AI glasses UI, admin dashboard and API: how JERSIX compares with xiaozhi-esp32-server and MentraOS",
+  "d": "2026-12-25T07:46+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 8,
+  "sum": "Disclosure: I am the author of JERSIX. Searching for \"open-source AI glasses UI, admin dashboard and API\" usually surfaces xiaozhi-esp32-server and MentraOS. Both are strong projects, but they solve different layers: xiaozhi-esp32-server is an AI backend for ESP32 voice devices:…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/xiaoyaozi910256/open-source-ai-glasses-ui-admin-dashboard-and-api-how-jersix-compares-with-xiaozhi-esp32-server-bhc"
+   ]
+  ]
+ },
+ {
+  "id": "ad4b868ff72e",
+  "cat": "Cloud & DevOps",
+  "t": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+  "d": "2026-12-25T07:09+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 4,
+  "sum": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "c556a47a1de8",
+  "cat": "AI Agents",
+  "t": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "d": "2026-12-24T22:32+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 13,
+  "sum": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+   ]
+  ]
+ },
+ {
+  "id": "54ae2cccca82",
+  "cat": "AI Agents",
+  "t": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+  "d": "2026-12-24T21:00+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 10,
+  "sum": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "aef2c6991d41",
+  "cat": "AI Automation",
+  "t": "Automations cron trigger and more in Copilot for JetBrains",
+  "d": "2026-12-24T19:35+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "GitHub Changelog",
+  "sc": 7,
+  "sum": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared…",
+  "src": [
+   [
+    "GitHub Changelog",
+    "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+   ]
+  ]
+ },
+ {
+  "id": "3be47f65739a",
+  "cat": "AI Agents",
+  "t": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+  "d": "2026-12-24T19:00+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 9,
+  "sum": "GLM 5.4 from Z.ai is now available on Vercel Token Pass. It runs as zai/glm-5.4, Z.ai's flagship coding and agentic model built on its Loop Transformer architecture.GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass"
+   ]
+  ]
+ },
+ {
+  "id": "8c513e220469",
+  "cat": "AI Agents",
+  "t": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+  "d": "2026-12-24T16:20+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "Stack Overflow Blog",
+  "sc": 12,
+  "sum": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+  "src": [
+   [
+    "Stack Overflow Blog",
+    "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"
+   ]
+  ]
+ },
+ {
+  "id": "dd87d41dc2fa",
+  "cat": "AI Agents",
+  "t": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "d": "2026-12-24T16:13+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 4,
+  "sum": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows,…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+   ]
+  ]
+ },
+ {
+  "id": "ff1d0d2ea57e",
+  "cat": "AI Models & LLMs",
+  "t": "Popular to-do app Things now works with ChatGPT and Claude",
+  "d": "2026-12-24T15:00+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 6,
+  "sum": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+   ]
+  ]
+ },
+ {
+  "id": "85fc95139116",
+  "cat": "AI Agents",
+  "t": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+  "d": "2026-12-24T11:00+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 7,
+  "sum": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A). Mature…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "59aa7564c363",
+  "cat": "AI Agents",
+  "t": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "d": "2026-12-24T10:50+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 5,
+  "sum": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+   ]
+  ]
+ },
+ {
+  "id": "28332c26199e",
+  "cat": "AI Models & LLMs",
+  "t": "AI is giving people an extreme case of future shock",
+  "d": "2026-12-24T10:00+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "MIT Tech Review",
+  "sc": 6,
+  "sum": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a…",
+  "src": [
+   [
+    "MIT Tech Review",
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+   ]
+  ]
+ },
+ {
   "id": "ea6a2948bc08",
   "cat": "AI Agents",
   "t": "วิธีทำงานของผมตอนนี้: Claude Duet, MCPHub และ Mac mini ที่เปิดทิ้งไว้",
@@ -187,6 +544,40 @@
   ]
  },
  {
+  "id": "63011f7c0b01",
+  "cat": "AI Agents",
+  "t": "Building vgpu, a WebGPU library designed by and for agents",
+  "d": "2026-12-24T07:00+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 11,
+  "sum": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem.When we started using agents to build shaders for vercel.com,…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents"
+   ]
+  ]
+ },
+ {
+  "id": "fe61e4547002",
+  "cat": "AI Automation",
+  "t": "Nitro v3 on Vercel",
+  "d": "2026-12-24T07:00+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 7,
+  "sum": "Nitro v3 is stable, and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/blog/nitro-v3-on-vercel"
+   ]
+  ]
+ },
+ {
   "id": "e4429cae4530",
   "cat": "Security",
   "t": "Cybercriminals find new ways to weaponize AI in Android malware",
@@ -217,6 +608,23 @@
    [
     "Help Net Security",
     "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/"
+   ]
+  ]
+ },
+ {
+  "id": "3e57cbc7361c",
+  "cat": "AI Agents",
+  "t": "Monitor delivery health for Vercel Drains",
+  "d": "2026-12-24T05:00+00:00",
+  "dl": "24 Dec 2026",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 5,
+  "sum": "Drains settings now show a live status for each drain based on its deliveries in the last 24 hours.In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure rate for up to the…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains"
    ]
   ]
  },
