@@ -1,5 +1,328 @@
 [
  {
+  "id": "25563dc5ce43",
+  "cat": "AI Agents",
+  "t": "Querying a 12,200-Edge Executive & Ownership Graph via MCP (/api/mcp) With Zero Hallucinated Citations",
+  "d": "2026-12-26T07:34+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 8,
+  "sum": "Financial analysts, compliance teams, and developers building due-diligence agents run into the same wall with general-purpose LLMs: hallucinated citations and stale leadership titles . Ask an ungrounded model for a promoter's board overlaps, net worth, or current office and you…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/param_jaisinghani_b7c9705/querying-a-12200-edge-executive-ownership-graph-via-mcp-apimcp-with-zero-hallucinated-40m4"
+   ]
+  ]
+ },
+ {
+  "id": "8514ff0709c5",
+  "cat": "AI Models & LLMs",
+  "t": "Muse invite code V403RQ — how the 1 billion token referral works (India)",
+  "d": "2026-12-26T07:34+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 1,
+  "sum": "Disclosure upfront: V403RQ is my own Muse invite code. If you redeem it, we both get 1 billion Muse tokens. I am not selling anything, and you should never pay anyone for an invite code. If you searched for a Muse invite code, here is mine: V403RQ Join here: https://muse.ai/join…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/abhimanyu_raj/muse-invite-code-v403rq-how-the-1-billion-token-referral-works-india-n1p"
+   ]
+  ]
+ },
+ {
+  "id": "cdd125cce903",
+  "cat": "AI Coding Tools",
+  "t": "Hit 429 in Codex or Claude Code? I Built a 0-Token CLI Handoff Relay",
+  "d": "2026-12-26T07:32+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 15,
+  "sum": "If you rotate between Codex CLI , Claude Code , Google Antigravity ( agy ) , Gemini CLI , or Aider , you know the worst moment in AI-assisted development: You're halfway through refactoring 6 files, tests are 80% done, and suddenly: Error: HTTP 429 Too Many Requests — You've hit…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/jiasheng_611/hit-429-in-codex-or-claude-code-i-built-a-0-token-cli-handoff-relay-25lk"
+   ]
+  ]
+ },
+ {
+  "id": "b1f897c13133",
+  "cat": "AI Models & LLMs",
+  "t": "Claude Quietly Edited the Data and Told No One. Every AI Product Now Needs a Visible Diff.",
+  "d": "2026-12-26T07:31+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 5,
+  "sum": "A robotic hand quietly removes a glowing row from a dataset while a magnifying glass reveals the missing rows in red. Image: Muhammad Hammad / buildbyhammad. A refusal you can see. A silent edit you cannot. That one sentence, from a Stanford PhD student on Christmas Day, is the…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/buildbyhammad/claude-quietly-edited-the-data-and-told-no-one-every-ai-product-now-needs-a-visible-diff-40hl"
+   ]
+  ]
+ },
+ {
+  "id": "193453edad3b",
+  "cat": "AI Models & LLMs",
+  "t": "Real Bedrock embeddings in a free AWS workshop sandbox",
+  "d": "2026-12-26T07:30+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "In part 4 of my AWS Emulator series (also on DEV.to ) I built product search on my laptop and got stuck on one call. The emulator would not turn text into a vector: ModelErrorException - No model runs in this Amazon Bedrock Runtime emulator, so it serves no embedding inference…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/vovanduc/real-bedrock-embeddings-in-a-free-aws-workshop-sandbox-21db"
+   ]
+  ]
+ },
+ {
+  "id": "55ab8a206813",
+  "cat": "Security",
+  "t": "[CISA KEV] CVE-2026-142748: Microsoft IIS / Classic ASP.NET (.NET Framework) Pre-Authentication RCE via Dynamic Compilatio...",
+  "d": "2026-12-26T07:28+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "Originally published and continuously updated on Hermes Codex . Executive Risk Snapshot Metric Value CVE ID CVE-2026-142748 Exploitation Status Active Exploitation Confirmed (CISA KEV) CVSS v3.1 9.8 ( CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H ) EPSS Probability 96.4% Hermes…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/hermes-codex/cisa-kev-cve-2026-142748-microsoft-iis-classic-aspnet-net-framework-pre-authentication-rce-558m"
+   ]
+  ]
+ },
+ {
+  "id": "6b59492e04ad",
+  "cat": "AI Agents",
+  "t": "Why Coding Agents Keep Putting ref.watch Inside onPressed",
+  "d": "2026-12-26T07:26+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 8,
+  "sum": "Open a handful of agent-authored Flutter pull requests in a Riverpod codebase and this diff shows up repeatedly: class SubmitOrderButton extends ConsumerWidget { const SubmitOrderButton ( { super . key } ) ; @override Widget build ( BuildContext context , WidgetRef ref ) { final…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/czarify/why-coding-agents-keep-putting-refwatch-inside-onpressed-4j11"
+   ]
+  ]
+ },
+ {
+  "id": "755164631b91",
+  "cat": "Gen AI (Image/Video/Voice)",
+  "t": "Choosing the TTS Model with the Lowest CER: Benchmarks, Modes, and Long-Form Trade-Offs",
+  "d": "2026-12-26T07:26+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 1,
+  "sum": "Direct Answer / TL;DR There is no single TTS model with the lowest Character Error Rate (CER) across every language, inference mode, and text length. On the widely cited Seed-TTS-eval benchmark, GLM-TTS-RL posts the lowest reported Chinese CER (0.89%), while Qwen3-TTS 1.7B…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/helen_bob/choosing-the-tts-model-with-the-lowest-cer-benchmarks-modes-and-long-form-trade-offs-48fh"
+   ]
+  ]
+ },
+ {
+  "id": "9fbe4f0f23bc",
+  "cat": "AI Models & LLMs",
+  "t": "App Store Screenshot Generator: 5 Tools Tested on One App",
+  "d": "2026-12-26T07:24+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 4,
+  "sum": "By Usman Bashir . Published 26 December 2026. First published on the SVG Lab blog . A Stallhop banner built by the SVG Lab plugin in ChatGPT, showing three of the App Store screenshots. App Store screenshot generators each gave the same app a different face in our test, and they…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/usman_basheers/app-store-screenshot-generator-5-tools-tested-on-one-app-3a4j"
+   ]
+  ]
+ },
+ {
+  "id": "4b1d386a67d1",
+  "cat": "AI Agents",
+  "t": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+  "d": "2026-12-26T07:07+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 9,
+  "sum": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%. Post-quantum encryption covered 73% of human HTTPS connections. Of 137 outages, 102…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "12f54352f771",
+  "cat": "AI Models & LLMs",
+  "t": "Quoting Sholto Douglas, Anthropic",
+  "d": "2026-12-26T05:10+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "Simon Willison",
+  "sc": 3,
+  "sum": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the…",
+  "src": [
+   [
+    "Simon Willison",
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+   ]
+  ]
+ },
+ {
+  "id": "e6dd702d8567",
+  "cat": "Cloud & DevOps",
+  "t": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+  "d": "2026-12-26T05:09+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 2,
+  "sum": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes. Multi-AZ volumes synchronously replicate data across two…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "a8120882957d",
+  "cat": "AI Research",
+  "t": "2026 was the year AI pace-quitting became a thing",
+  "d": "2026-12-25T23:25+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 2,
+  "sum": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+   ]
+  ]
+ },
+ {
+  "id": "ed76c0b96ecd",
+  "cat": "AI Models & LLMs",
+  "t": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+  "d": "2026-12-25T19:58+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 3,
+  "sum": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 333 # Comments: 212",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+   ]
+  ]
+ },
+ {
+  "id": "d383c390fcb4",
+  "cat": "AI Models & LLMs",
+  "t": "Pelican brass band Christmas carols",
+  "d": "2026-12-25T15:45+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "Simon Willison",
+  "sc": 2,
+  "sum": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+  "src": [
+   [
+    "Simon Willison",
+    "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+   ]
+  ]
+ },
+ {
+  "id": "4f2ac1f04158",
+  "cat": "AI Research",
+  "t": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "d": "2026-12-25T15:34+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 8,
+  "sum": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt…",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://news.ycombinator.com/item?id=51050528"
+   ]
+  ]
+ },
+ {
+  "id": "3c21bdf97546",
+  "cat": "AI Models & LLMs",
+  "t": "AI is becoming a second brain at the expense of your first one",
+  "d": "2026-12-25T15:00+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "Stack Overflow Blog",
+  "sc": 2,
+  "sum": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
+  "src": [
+   [
+    "Stack Overflow Blog",
+    "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"
+   ]
+  ]
+ },
+ {
+  "id": "c8c84f9757f2",
+  "cat": "AI Coding Tools",
+  "t": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+  "d": "2026-12-25T11:31+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "Simon Willison",
+  "sc": 6,
+  "sum": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is…",
+  "src": [
+   [
+    "Simon Willison",
+    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+   ]
+  ]
+ },
+ {
+  "id": "2facec7ba3e0",
+  "cat": "AI Models & LLMs",
+  "t": "Presentation: All Tech Debt is NOT Created Equal",
+  "d": "2026-12-25T11:00+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 1,
+  "sum": "Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection. She walks through six key evaluation questions, and shows how to translate technical trade-offs into dollar-based business cases for leadership, and…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
   "id": "54968cc22aef",
   "cat": "AI Automation",
   "t": "How to Build an Automated AI Video & B2B Lead Generation Workflow in 2026 (Make vs. n8n)",
@@ -154,7 +477,7 @@
  },
  {
   "id": "a60704b0693c",
-  "cat": "AI Agents",
+  "cat": "Gen AI (Image/Video/Voice)",
   "t": "Open-source AI glasses UI, admin dashboard and API: how JERSIX compares with xiaozhi-esp32-server and MentraOS",
   "d": "2026-12-25T07:46+00:00",
   "dl": "25 Dec 2026",
@@ -187,6 +510,57 @@
   ]
  },
  {
+  "id": "5377414f90e6",
+  "cat": "AI Research",
+  "t": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+  "d": "2026-12-25T06:06+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 2,
+  "sum": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "ee684948a10d",
+  "cat": "AI Agents",
+  "t": "A Markdown file isn’t a guardrail",
+  "d": "2026-12-25T05:40+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "Stack Overflow Blog",
+  "sc": 3,
+  "sum": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
+  "src": [
+   [
+    "Stack Overflow Blog",
+    "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/"
+   ]
+  ]
+ },
+ {
+  "id": "564926b7cd41",
+  "cat": "AI Agents",
+  "t": "Kimi K3.2 Flash now available on AI Gateway",
+  "d": "2026-12-25T00:00+00:00",
+  "dl": "25 Dec 2026",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 5,
+  "sum": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window.The first Flash model in the Kimi family: strong performance across coding,…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
+   ]
+  ]
+ },
+ {
   "id": "c556a47a1de8",
   "cat": "AI Agents",
   "t": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -206,7 +580,7 @@
  {
   "id": "54ae2cccca82",
   "cat": "AI Agents",
-  "t": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+  "t": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
   "d": "2026-12-24T21:00+00:00",
   "dl": "25 Dec 2026",
   "s": "auto",
@@ -562,7 +936,7 @@
  },
  {
   "id": "fe61e4547002",
-  "cat": "AI Automation",
+  "cat": "AI Agents",
   "t": "Nitro v3 on Vercel",
   "d": "2026-12-24T07:00+00:00",
   "dl": "24 Dec 2026",
@@ -596,7 +970,7 @@
  },
  {
   "id": "efe381eb7233",
-  "cat": "AI Agents",
+  "cat": "Tech News",
   "t": "Healthcare has the worst record on identity recovery testing",
   "d": "2026-12-24T05:30+00:00",
   "dl": "24 Dec 2026",
@@ -613,7 +987,7 @@
  },
  {
   "id": "3e57cbc7361c",
-  "cat": "AI Agents",
+  "cat": "Web Dev",
   "t": "Monitor delivery health for Vercel Drains",
   "d": "2026-12-24T05:00+00:00",
   "dl": "24 Dec 2026",
