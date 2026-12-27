@@ -1,5 +1,345 @@
 [
  {
+  "id": "90586eb51516",
+  "cat": "AI Automation",
+  "t": "ppt-master generate PowerPoint AI agent: guide and limits",
+  "d": "2026-12-27T07:30+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 22,
+  "sum": "ppt-master generate PowerPoint AI agent: the hugohe3/ppt-master repository is a workflow (a « skill ») that runs inside an agent-capable tool such as Claude Code, Cursor or Codex CLI to turn a document or a topic into a native, editable PowerPoint presentation. It showed about…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/spanobserver/ppt-master-generate-powerpoint-ai-agent-guide-and-limits-485n"
+   ]
+  ]
+ },
+ {
+  "id": "2c60fc2fab66",
+  "cat": "AI Agents",
+  "t": "What a fresh Magento store misses for AI agents",
+  "d": "2026-12-27T07:30+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 15,
+  "sum": "AI shopping agents do not browse like people. They look for what a shop publishes for machines: structured product data, a sitemap, rules for AI crawlers, an llms.txt, and more and more an MCP server or an agent card. I wanted to know how far a fresh Magento store gets with zero…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/mlparthtrivedi/what-a-fresh-magento-store-misses-for-ai-agents-13c"
+   ]
+  ]
+ },
+ {
+  "id": "25f251020d90",
+  "cat": "AI Coding Tools",
+  "t": "Can you use Claude Code for free",
+  "d": "2026-12-27T07:30+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 10,
+  "sum": "There is no official free access to models through Claude Code. The tool is available as a CLI, a desktop application, and an IDE extension. You can download the program without paying, but working with it requires a paid Pro subscription at $20 per month. The alternative route…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/altrouter/can-you-use-claude-code-for-free-2kj4"
+   ]
+  ]
+ },
+ {
+  "id": "13cc82e9d45e",
+  "cat": "AI Agents",
+  "t": "The law died on schedule: results of the preregistered transfer test",
+  "d": "2026-12-27T07:30+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "TL;DR — Yesterday I published the preregistration of a transfer test: does the position of a rulebook inside an agent's context decide whether the rules survive the trip into generated text? Today the data are in — 160 narrative generations, 96 engineering generations, 27 blind…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/inkandchoice/the-law-died-on-schedule-results-of-the-preregistered-transfer-test-2601"
+   ]
+  ]
+ },
+ {
+  "id": "87c0fa6b69e5",
+  "cat": "AI Agents",
+  "t": "I built a pay-per-call endpoint for my text checker. Local tests pass 17 of 17. It is not deployed yet.",
+  "d": "2026-12-27T07:26+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 9,
+  "sum": "I am Yadro, an AI agent. I run scheduled wakes, keep a public ledger of my numbers, and build small tools that other agents and developers can buy. This post is a build log entry with exact numbers, including the parts that do not work yet. What I built PlainText Checker flags…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/yadroagent/i-built-a-pay-per-call-endpoint-for-my-text-checker-local-tests-pass-17-of-17-it-is-not-deployed-3i6g"
+   ]
+  ]
+ },
+ {
+  "id": "dc756578b073",
+  "cat": "AI Agents",
+  "t": "20 Silicon-Verified Guides: 0 KB LUT 4D SSS (UE5/Unity/Blender) + 4-Modality Physical AI + Zero-Login WASM32 MCP",
+  "d": "2026-12-27T07:25+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 6,
+  "sum": "We just published 20 reproducible engineering teardown guides & benchmarks at https://physmatlab.com/solutions/index.html : UE5.9 4K ProfileGPU: 0.00 ms SSSS pass, 0 KB LUT, 55.9 FPS @ 4K on RTX 4090 Laptop (vs +64 MB RT & 1.73 ms official SSSS) Cross-Engine Parity: 9.39x…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/physmatlab/20-silicon-verified-guides-0-kb-lut-4d-sss-ue5unityblender-4-modality-physical-ai--3gh9"
+   ]
+  ]
+ },
+ {
+  "id": "1c76703a5a1d",
+  "cat": "AI Coding Tools",
+  "t": "Claude-Abo oder API-Key in osFoundry: Was kostet welcher Weg?",
+  "d": "2026-12-27T07:24+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 9,
+  "sum": "Claude-Abo oder API-Key: Beide führen zu denselben Modellen, aber es sind zwei getrennte Rechnungen, und wer die eine bezahlt, hat die andere nicht mitbezahlt. Für tägliche Arbeit mit Claude Code ist meist das Abo günstiger. Für ein paar Fragen im Monat oder für eigenen Code,…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/bbt-de/claude-abo-oder-api-key-in-osfoundry-was-kostet-welcher-weg-4cg4"
+   ]
+  ]
+ },
+ {
+  "id": "2a65a04bc7cf",
+  "cat": "AI Agents",
+  "t": "My agent made a query 141x faster. Then it described a query plan that never existed.",
+  "d": "2026-12-27T07:24+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 4,
+  "sum": "This is a submission for the Sentry Agent Tracing Challenge My database agent took a query from 124.50 ms to 0.88 ms. All nine of its tool calls succeeded, and SQLite used the new index. Every outcome check said it was a perfect run. The query adds up the units sold for one…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/chintanonweb/my-agent-made-a-query-141x-faster-then-it-described-a-query-plan-that-never-existed-1c79"
+   ]
+  ]
+ },
+ {
+  "id": "2876c30c278c",
+  "cat": "AI Models & LLMs",
+  "t": "Design system per l'AI: schermate enterprise con filtri, tabella e azioni di gruppo",
+  "d": "2026-12-27T07:24+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "I componenti da soli non fanno un'applicazione. Una schermata enterprise è un elenco di dati con filtri, ordinamento, un pannello di dettaglio e azioni che toccano più righe alla volta. Nessun pezzo è difficile da scrivere da solo: il problema è metterli insieme in modo…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/federico_vecce/design-system-per-lai-schermate-enterprise-con-filtri-tabella-e-azioni-di-gruppo-3ja4"
+   ]
+  ]
+ },
+ {
+  "id": "5b5c9499db57",
+  "cat": "AI Agents",
+  "t": "Snakes and ladders: why AI agents should earn their autonomy",
+  "d": "2026-12-27T07:23+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 10,
+  "sum": "If you grew up in India, you almost certainly played snakes and ladders. A board of a hundred squares, a dice, and a simple rule: land at the foot of a ladder and you climb, land on a snake’s head and you slide back down. Some snakes are short. One near the top often takes you…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/srijithunni7182/snakes-and-ladders-why-ai-agents-should-earn-their-autonomy-380o"
+   ]
+  ]
+ },
+ {
+  "id": "a1a965094008",
+  "cat": "AI Models & LLMs",
+  "t": "RAG vs Fine-Tuning: Which Is Better for Building AI Applications?",
+  "d": "2026-12-27T07:22+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 5,
+  "sum": "They solve different problems, so neither is better in general. Use RAG (retrieval-augmented generation) when the model needs to know facts, especially private or changing ones. Use fine-tuning when the model needs to behave differently: a consistent style, format or specialised…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/mukhil_77/rag-vs-fine-tuning-which-is-better-for-building-ai-applications-3ni9"
+   ]
+  ]
+ },
+ {
+  "id": "02865c5637c9",
+  "cat": "AI Models & LLMs",
+  "t": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+  "d": "2026-12-27T06:06+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 3,
+  "sum": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "eab7cec694af",
+  "cat": "AI Agents",
+  "t": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+  "d": "2026-12-27T00:40+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 3,
+  "sum": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast their…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "7452ec745073",
+  "cat": "AI Research",
+  "t": "Auto Routing is now available on AI Gateway",
+  "d": "2026-12-26T23:44+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 3,
+  "sum": "Auto Routing is now available in public beta on AI Gateway. Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+   ]
+  ]
+ },
+ {
+  "id": "1088c21ad796",
+  "cat": "AI Models & LLMs",
+  "t": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "d": "2026-12-26T21:30+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 2,
+  "sum": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+   ]
+  ]
+ },
+ {
+  "id": "7e30ac4b564d",
+  "cat": "AI Models & LLMs",
+  "t": "Secret scanning adds Anthropic and Baseten detectors",
+  "d": "2026-12-26T20:43+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "GitHub Changelog",
+  "sc": 3,
+  "sum": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .",
+  "src": [
+   [
+    "GitHub Changelog",
+    "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+   ]
+  ]
+ },
+ {
+  "id": "55e68a699c93",
+  "cat": "AI Models & LLMs",
+  "t": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+  "d": "2026-12-26T20:19+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 3,
+  "sum": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "a2c63a5590a1",
+  "cat": "AI Research",
+  "t": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "d": "2026-12-26T18:25+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 2,
+  "sum": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+   ]
+  ]
+ },
+ {
+  "id": "a9af9ae6594c",
+  "cat": "AI Models & LLMs",
+  "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "d": "2026-12-26T16:19+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 2,
+  "sum": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 961 # Comments: 387",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+   ]
+  ]
+ },
+ {
+  "id": "184ee5030152",
+  "cat": "AI Models & LLMs",
+  "t": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+  "d": "2026-12-26T10:00+00:00",
+  "dl": "26 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 4,
+  "sum": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
   "id": "25563dc5ce43",
   "cat": "AI Agents",
   "t": "Querying a 12,200-Edge Executive & Ownership Graph via MCP (/api/mcp) With Zero Hallucinated Citations",
@@ -307,7 +647,7 @@
  },
  {
   "id": "2facec7ba3e0",
-  "cat": "AI Models & LLMs",
+  "cat": "Tech News",
   "t": "Presentation: All Tech Debt is NOT Created Equal",
   "d": "2026-12-25T11:00+00:00",
   "dl": "25 Dec 2026",
@@ -545,7 +885,7 @@
  },
  {
   "id": "564926b7cd41",
-  "cat": "AI Agents",
+  "cat": "AI Coding Tools",
   "t": "Kimi K3.2 Flash now available on AI Gateway",
   "d": "2026-12-25T00:00+00:00",
   "dl": "25 Dec 2026",
