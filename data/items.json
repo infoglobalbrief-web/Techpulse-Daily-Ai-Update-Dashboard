@@ -1,5 +1,430 @@
 [
  {
+  "id": "67a10fe544af",
+  "cat": "AI Research",
+  "t": "Monday Is for Decisions, Not Research",
+  "d": "2026-12-28T08:32+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "Most solo sellers and creators lose Monday the same way: tabs open, ideas half-checked, a video half-planned, and by evening nothing is decided. The research ate the day that was supposed to set up the week. The fix is not working faster. It is deciding once, in one sitting,…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/yacine_zrk/monday-is-for-decisions-not-research-o7k"
+   ]
+  ]
+ },
+ {
+  "id": "851e48afdb95",
+  "cat": "AI Agents",
+  "t": "Did Claude Code and Codex read the same version of the brief?",
+  "d": "2026-12-28T08:30+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 14,
+  "sum": "Claude Code drafts a note telling walkers to meet at the east gate. Codex reviews the directions and says the west gate looks right. Both messages in the group refer to the same task and the same file, brief.txt . I built a small Python example to see how little has to change…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/liuchenxi0124design/did-claude-code-and-codex-read-the-same-version-of-the-brief-4gj8"
+   ]
+  ]
+ },
+ {
+  "id": "67c0cdf9036a",
+  "cat": "AI Agents",
+  "t": "Stop pasting vague screenshots into Claude Code: introducing reportthebug v0.2.0",
+  "d": "2026-12-28T08:29+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 21,
+  "sum": "Most bug fixes in web apps stall for two simple reasons. First, commercial browser bug reporters upload DOM snapshots, network payloads, cookies, and internal staging screens to a vendor cloud behind per-seat pricing. Second, when you ask an AI coding agent like Claude Code,…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/arifjs/stop-pasting-vague-screenshots-into-claude-code-introducing-reportthebug-v020-124l"
+   ]
+  ]
+ },
+ {
+  "id": "62f075b13476",
+  "cat": "AI Agents",
+  "t": "Automating Customer Support with AI Agents",
+  "d": "2026-12-28T08:29+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 10,
+  "sum": "Customer support is one of the most critical aspects of running a successful business, yet it remains one of the most resource-intensive. Enter AI agents: autonomous systems that go far beyond simple chatbots to resolve complex customer issues in real-time. 💀 The Death of the…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/klyx/automating-customer-support-with-ai-agents-26dg"
+   ]
+  ]
+ },
+ {
+  "id": "0c3d88b5d532",
+  "cat": "AI Models & LLMs",
+  "t": "A tiny command classifier can recognize an instruction and still misunderstand it",
+  "d": "2026-12-28T08:29+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 1,
+  "sum": "An engineering note from DiLab, based on the Shtrih Windows desktop companion project. This article was written with AI assistance; the linked predictions and executable tests are reproducible project artifacts. Shtrih is a small animated character that lives on the Windows…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/dilab/a-tiny-command-classifier-can-recognize-an-instruction-and-still-misunderstand-it-46f9"
+   ]
+  ]
+ },
+ {
+  "id": "27ea03b07358",
+  "cat": "AI Coding Tools",
+  "t": "osFoundry में Claude Code और Codex की तुलना का मतलब निकले, इसके लिए कितने सवाल चाहिए?",
+  "d": "2026-12-28T08:27+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 12,
+  "sum": "मान लीजिए दो असिस्टेंट बिल्कुल बराबर हैं। दोनों आपके 75% सवाल सही करते हैं। दोनों से वही दस सवाल पूछिए, और 79% तुलनाओं में कोई एक आगे निकलेगा। 43% में वह दो या उससे ज़्यादा अंकों से आगे होगा। ये आँकड़े एक सिमुलेशन से आए हैं, और Claude Code बनाम Codex वाले ज़्यादातर लेखों पर ठीक…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/bbt-hi/osfoundry-men-claude-code-aur-codex-kii-tulnaa-kaa-mtlb-nikle-iske-lie-kitne-svaal-caahie-2gfm"
+   ]
+  ]
+ },
+ {
+  "id": "0bd493488f61",
+  "cat": "Gen AI (Image/Video/Voice)",
+  "t": "I Built a Multilingual macOS Voice Assistant Using Sarvam AI: Here's How It Works",
+  "d": "2026-12-28T08:26+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 4,
+  "sum": "Most of the interesting engineering behind a voice assistant happens between the moment a user speaks and the moment the application responds. For the Sarvam Year-End Hackathon, I've been building Mitra, an open-source AI assistant for macOS that combines voice conversations,…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/ryan_fernandes_ee6955ee2a/i-built-a-multilingual-macos-voice-assistant-using-sarvam-ai-heres-how-it-works-4ob0"
+   ]
+  ]
+ },
+ {
+  "id": "c09330c6eb74",
+  "cat": "AI Automation",
+  "t": "Why I stopped writing Notion PRDs for AI-generated HTML prototypes (and open-sourced a local-first annotation studio)",
+  "d": "2026-12-28T08:25+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 11,
+  "sum": "Over the past year, my workflow as a Product Manager changed completely. Instead of spending two days dragging boxes in Axure or Figma, I started generating interactive HTML prototypes directly with Cursor, Claude Code, and Antigravity. Going from idea to clickable prototype…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/tang_tangtang/why-i-stopped-writing-notion-prds-for-ai-generated-html-prototypes-and-open-sourced-a-local-first-5c8o"
+   ]
+  ]
+ },
+ {
+  "id": "9d7451aa7b33",
+  "cat": "AI Agents",
+  "t": "Self-Hosting OpenClaw vs Paying for Managed Agents",
+  "d": "2026-12-28T08:24+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 7,
+  "sum": "OpenClaw is open source, so the interesting question is not whether an agent team can run. It is who operates the machine it runs on, who holds the API keys, and who gets paged when a scheduled job silently stops producing output. Managed wrappers such as InstantlyClaw sell one…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/smarttoolsradar/self-hosting-openclaw-vs-paying-for-managed-agents-5j7"
+   ]
+  ]
+ },
+ {
+  "id": "ec1ef05e4d5e",
+  "cat": "AI Agents",
+  "t": "I Built AvoraAI: A Plug-and-Play Voice Call Agent With No Language Barriers",
+  "d": "2026-12-28T08:24+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 5,
+  "sum": "Full-Stack in Production — by Appam Venkatesh Every business loses calls. The clinic is busy, the real-estate agent is on another call, the coaching institute is closed for the night. The customer does not wait. They call the next business on the list. Now add language. In…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/appamvenkatesh/i-built-avoraai-a-plug-and-play-voice-call-agent-with-no-language-barriers-33am"
+   ]
+  ]
+ },
+ {
+  "id": "84aa242ef6c6",
+  "cat": "Security",
+  "t": "Securing AI's Bridge: Docker and MCP Safety",
+  "d": "2026-12-28T08:23+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 16,
+  "sum": "The Unseen Bridge: How an Unsecured MCP Server Invites Rogue AI into Enterprise OS A developer prompts an AI assistant to index a research paper. Behind the scenes, the Model Context Protocol (MCP) kicks into gear, connecting the desktop client to a local database server. But…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/gp-ia-blog/securing-ais-bridge-docker-and-mcp-safety-1i9a"
+   ]
+  ]
+ },
+ {
+  "id": "3fd71c4df914",
+  "cat": "Security",
+  "t": "Free open-source scanner finds AWS roles that can make themselves admin",
+  "d": "2026-12-28T06:30+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 2,
+  "sum": "Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/"
+   ]
+  ]
+ },
+ {
+  "id": "e061f0d1aea1",
+  "cat": "AI Models & LLMs",
+  "t": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+  "d": "2026-12-28T06:06+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 7,
+  "sum": "Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisation. The case shows how formal verification can check complex AI-assisted work, as in AWS's…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "c642704b49e2",
+  "cat": "Security",
+  "t": "Companies give AI agents human-level access, often without a key security control",
+  "d": "2026-12-28T06:00+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 12,
+  "sum": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/"
+   ]
+  ]
+ },
+ {
+  "id": "bedd8d78cf48",
+  "cat": "Security",
+  "t": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+  "d": "2026-12-28T05:30+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 4,
+  "sum": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/"
+   ]
+  ]
+ },
+ {
+  "id": "6c628c13540b",
+  "cat": "AI Models & LLMs",
+  "t": "The old data you delete today could be what AI needs tomorrow",
+  "d": "2026-12-28T05:00+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 2,
+  "sum": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/"
+   ]
+  ]
+ },
+ {
+  "id": "5837efec41d7",
+  "cat": "AI Models & LLMs",
+  "t": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "d": "2026-12-28T02:32+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 6,
+  "sum": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1177 # Comments: 329",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://twitter.com/addyosmani/status/2137276318526148657"
+   ]
+  ]
+ },
+ {
+  "id": "bf6f5d0bfc6e",
+  "cat": "AI Models & LLMs",
+  "t": "AI in 2050: Three obsessions and a utopia",
+  "d": "2026-12-28T00:19+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 2,
+  "sum": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 117 # Comments: 65",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+   ]
+  ]
+ },
+ {
+  "id": "594b78570a58",
+  "cat": "AI Models & LLMs",
+  "t": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+  "d": "2026-12-27T23:05+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 6,
+  "sum": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 322 # Comments: 272",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://twitter.com/nicodalporto/status/2137242152950452287"
+   ]
+  ]
+ },
+ {
+  "id": "8e170930ce66",
+  "cat": "AI Models & LLMs",
+  "t": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "d": "2026-12-27T19:32+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 4,
+  "sum": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+   ]
+  ]
+ },
+ {
+  "id": "5f0c0c4d590e",
+  "cat": "Security",
+  "t": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+  "d": "2026-12-27T19:00+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 5,
+  "sum": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis, security, and Google Play compliance. By Sergio De…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "27efa4f483e1",
+  "cat": "Security",
+  "t": "Asia-Pacific ends 2026 on high cyber alert",
+  "d": "2026-12-27T17:00+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 2,
+  "sum": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+   ]
+  ]
+ },
+ {
+  "id": "2439b5d51133",
+  "cat": "AI Models & LLMs",
+  "t": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "d": "2026-12-27T13:29+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 2,
+  "sum": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 402 # Comments: 312",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+   ]
+  ]
+ },
+ {
+  "id": "c131aa7ec72d",
+  "cat": "AI Agents",
+  "t": "Endings and Beginnings",
+  "d": "2026-12-27T11:54+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "Simon Willison",
+  "sc": 3,
+  "sum": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices…",
+  "src": [
+   [
+    "Simon Willison",
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+   ]
+  ]
+ },
+ {
+  "id": "1f42131e05e1",
+  "cat": "AI Agents",
+  "t": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+  "d": "2026-12-27T10:05+00:00",
+  "dl": "27 Dec 2026",
+  "s": "auto",
+  "sl": "Simon Willison",
+  "sc": 2,
+  "sum": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a…",
+  "src": [
+   [
+    "Simon Willison",
+    "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+   ]
+  ]
+ },
+ {
   "id": "90586eb51516",
   "cat": "AI Automation",
   "t": "ppt-master generate PowerPoint AI agent: guide and limits",
