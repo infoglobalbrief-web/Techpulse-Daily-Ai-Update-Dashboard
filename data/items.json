@@ -1,5 +1,464 @@
 [
  {
+  "id": "f3b11a804906",
+  "cat": "AI Agents",
+  "t": "3 Debugging Habits That Fix Most Agent Failures",
+  "d": "2026-12-29T08:40+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 10,
+  "sum": "Debugging AI Agents: Three Habits That Actually Help Agent projects fail in boring ways. The prototype works, then the third iteration forgets what the first one learned. Here are three habits that make a real difference. 1. Keep a memory you can inspect If you cannot read what…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/golflover2023/3-debugging-habits-that-fix-most-agent-failures-3nb6"
+   ]
+  ]
+ },
+ {
+  "id": "b8cc9730d435",
+  "cat": "AI Agents",
+  "t": "My coding agent made opposite calls on the same robots.txt line",
+  "d": "2026-12-29T08:37+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 8,
+  "sum": "The README of my Apify actors repo has a rule for every data source: \"robots.txt honoured (including written bans on automated access)\". The actors are mine and my coding agent builds them. Before writing code it produces a feasibility doc per source, with what the robots.txt…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/dot_phil/my-coding-agent-made-opposite-calls-on-the-same-robotstxt-line-h9p"
+   ]
+  ]
+ },
+ {
+  "id": "9a840357ca45",
+  "cat": "AI Agents",
+  "t": "Let an AI agent query BigQuery without a surprise bill",
+  "d": "2026-12-29T08:36+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 13,
+  "sum": "Give an AI agent your warehouse and the first thing it writes is SELECT *. On a big table that one query can cost real money. Here's a 50-line MCP server that checks the bill before anything runs. Originally published on The Working Idea , where you can try the guard's maths in…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/ideamechanic/let-an-ai-agent-query-bigquery-without-a-surprise-bill-2onn"
+   ]
+  ]
+ },
+ {
+  "id": "11f731e440a3",
+  "cat": "AI Models & LLMs",
+  "t": "Kimi K3.2 Flash API Is Open: Cached Input Drops to 0.6 Cents per Million, but Latency Stays Unpublished",
+  "d": "2026-12-29T08:35+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "Six days ago I wrote about Moonshot AI unveiling Kimi K3.2 Flash with one big asterisk: the API was still closed. You could look at the model, but you could not build on it. That asterisk just expired. Moonshot has now opened API access to Kimi K3.2 Flash, and the pricing is the…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/paullovelace/kimi-k32-flash-api-is-open-cached-input-drops-to-06-cents-per-million-but-latency-stays-1g5o"
+   ]
+  ]
+ },
+ {
+  "id": "451750f0fcc3",
+  "cat": "Security",
+  "t": "5 BYOK LLM & Multi-Agent Security Traps We Hardened in Zero-Dependency Node.js 20+",
+  "d": "2026-12-29T08:33+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 17,
+  "sum": "Most Bring-Your-Own-Key (BYOK) LLM wrappers and multi-agent backends look clean during a hackathon—until the first real security review. In a single afternoon of threat modeling an AI agent API, five recurring failure modes show up almost everywhere: BYOK API keys leak through…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/nhan_cua_chung_ta/5-byok-llm-multi-agent-security-traps-we-hardened-in-zero-dependency-nodejs-20-4hg3"
+   ]
+  ]
+ },
+ {
+  "id": "56ff389942f9",
+  "cat": "AI Agents",
+  "t": "Mind Management in the Age of AI: Do I Want to Read It?",
+  "d": "2026-12-29T08:32+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 8,
+  "sum": "I caught myself describing what I had been doing for the previous four hours as ‘coding’. I had at least five AI agents running in different terminals on two laptops. Another five were working on a fairly substantial server in a data centre. I was going from one terminal to…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/alexmikhalev/mind-management-in-the-age-of-ai-do-i-want-to-read-it-41gf"
+   ]
+  ]
+ },
+ {
+  "id": "972904d73113",
+  "cat": "Security",
+  "t": "Security flaw in ByteDance's UI-TARS tool allows remote computer control",
+  "d": "2026-12-29T08:31+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 12,
+  "sum": "A maximum-severity flaw impacting ByteDance's open-source UI-TARS AI agent is under active exploitation. CVE-2026-81735 involves missing authentication in HTTP mode MCP servers, allowing remote command execution. While a patch was merged on GitHub, fixes were never ported to…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/hacksgr/security-flaw-in-bytedances-ui-tars-tool-allows-remote-computer-control-3hin"
+   ]
+  ]
+ },
+ {
+  "id": "7dd91db84d87",
+  "cat": "AI Agents",
+  "t": "อ้างว่าพิสูจน์ทางคณิตศาสตร์ว่าวิศวกรรมซอฟต์แวร์จบแล้ว: เปิดต้นฉบับ arXiv 2606.05608 ดูว่าจริงแค่ไหน",
+  "d": "2026-12-29T08:30+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 12,
+  "sum": "โพสต์ในกลุ่ม Facebook \"Open Source, Local LLM & AI Agent\" คืนวันที่ 28 ธ.ค. 2026 เล่าว่านักวิจัยจีนตีพิมพ์บทความชื่อ \"The End of Software Engineering\" ซึ่งเป็น \"การพิสูจน์ทางคณิตศาสตร์ตั้งแต่หลักการแรก\" ว่าวิธีสร้างซอฟต์แวร์ 58 ปีที่ผ่านมา \"ล้าสมัยอย่างเป็นทางการ\" ตอนที่ผมเปิดดู…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/sarantoon/aangwaaphisuucchnthaangkhnitsaastrwaawiswkrrmchftaewrcchbaelw-epidtnchbab-arxiv-260605608-duuwaacchringaekhaihn-3o9h"
+   ]
+  ]
+ },
+ {
+  "id": "a3b54faee889",
+  "cat": "AI Agents",
+  "t": "Building Streamable HTTP MCP Servers Behind Nginx and Reverse Proxies",
+  "d": "2026-12-29T08:30+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 7,
+  "sum": "Why Local MCP Servers Break Behind Reverse Proxies Moving a Model Context Protocol (MCP) server from local stdio to remote Streamable HTTP sounds straightforward until you put Nginx in front of it. Suddenly, tool calls stall for 60 seconds, streaming responses arrive in one…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/zubair933/building-streamable-http-mcp-servers-behind-nginx-and-reverse-proxies-n5g"
+   ]
+  ]
+ },
+ {
+  "id": "a1ea3d1eaff8",
+  "cat": "AI Models & LLMs",
+  "t": "อาชีพไหนรอดจาก AI: ตรวจแผนที่ 47 อาชีพจากอินเดีย กับหลักฐานจาก Anthropic, ILO และ TDRI",
+  "d": "2026-12-29T08:30+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 5,
+  "sum": "โพสต์ของ Kobsak Pootrakool บน Facebook วันที่ 25 ธ.ค. 2026 แชร์ภาพแผนที่อาชีพจากอินเดียชื่อ \"Which jobs in India are most exposed to AI?\" แล้วสรุปว่าอาชีพกลุ่มสีแดงจะถูกกระทบมาก กลุ่มสีน้ำเงินเป็นเหยื่อรายต่อไป ส่วนกลุ่มสีเขียวนั้นยังปลอดภัย ตอนที่ผมเปิดดู โพสต์นี้มี 367…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/sarantoon/aachiiphaihnrdcchaak-ai-trwcchaephnthii-47-aachiiphcchaakinediiy-kabhlakthaancchaak-anthropic-ilo-aela-tdri-163f"
+   ]
+  ]
+ },
+ {
+  "id": "292cdb3ffd0d",
+  "cat": "AI Models & LLMs",
+  "t": "Rate-limiting a local model server with nginx limit_req",
+  "d": "2026-12-29T08:30+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "A practical guide. Every command below was run on the system described in the prerequisites, and the date it was last checked is in the line above. Configure nginx leaky-bucket rate limiting in front of a local model server, with burst and nodelay explained and what a rejected…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/adelando_gameing_dac3ed98/rate-limiting-a-local-model-server-with-nginx-limitreq-5hie"
+   ]
+  ]
+ },
+ {
+  "id": "a60fbad58e8e",
+  "cat": "Security",
+  "t": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+  "d": "2026-12-29T07:00+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 17,
+  "sum": "In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/"
+   ]
+  ]
+ },
+ {
+  "id": "381887676d47",
+  "cat": "Security",
+  "t": "AI is changing cybersecurity from the codebase to the factory floor",
+  "d": "2026-12-29T06:30+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 5,
+  "sum": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/"
+   ]
+  ]
+ },
+ {
+  "id": "2009505fb5e4",
+  "cat": "AI Automation",
+  "t": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+  "d": "2026-12-29T06:03+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 14,
+  "sum": "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster crawls and lower memory use than headless Chrome, but protocol support…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "984e88857669",
+  "cat": "Security",
+  "t": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+  "d": "2026-12-29T06:00+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 3,
+  "sum": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/"
+   ]
+  ]
+ },
+ {
+  "id": "62099d361dbc",
+  "cat": "Security",
+  "t": "What about Bob? The coding agent with governance baked in",
+  "d": "2026-12-29T05:40+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "Stack Overflow Blog",
+  "sc": 14,
+  "sum": "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.",
+  "src": [
+   [
+    "Stack Overflow Blog",
+    "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/"
+   ]
+  ]
+ },
+ {
+  "id": "c05b0547331f",
+  "cat": "Security",
+  "t": "Automation overtakes humans in responding to high-impact security incidents",
+  "d": "2026-12-29T05:30+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 5,
+  "sum": "The share of organizations where systems act automatically under human oversight during high-impact security incidents grew from 9% to 40% in a year, a survey of 302 U.S. cybersecurity leaders by threat intelligence company Anomali shows. Over the same period, humans went from…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/"
+   ]
+  ]
+ },
+ {
+  "id": "bad9927a124a",
+  "cat": "AI Models & LLMs",
+  "t": "Every \"rogue AI\" incident was prompted to go rogue",
+  "d": "2026-12-29T04:13+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 2,
+  "sum": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 297 # Comments: 144",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://emeraldbook.org/news/dec-2526-2/"
+   ]
+  ]
+ },
+ {
+  "id": "02098b1a61cb",
+  "cat": "AI Models & LLMs",
+  "t": "Removing a fraud prevention test from Claude",
+  "d": "2026-12-29T01:18+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 3,
+  "sum": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 500 # Comments: 344",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   ]
+  ]
+ },
+ {
+  "id": "a5afb46d3620",
+  "cat": "Security",
+  "t": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "d": "2026-12-28T22:30+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 4,
+  "sum": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+   ]
+  ]
+ },
+ {
+  "id": "6d30b833ec75",
+  "cat": "AI Models & LLMs",
+  "t": "Check if Claude Desktop's hidden device check ran on your computer",
+  "d": "2026-12-28T20:36+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 3,
+  "sum": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 922 # Comments: 320",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://github.com/LayoutXML/Umber-Finch-check"
+   ]
+  ]
+ },
+ {
+  "id": "c7432ebaf234",
+  "cat": "AI Models & LLMs",
+  "t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "d": "2026-12-28T20:33+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 7,
+  "sum": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+   ]
+  ]
+ },
+ {
+  "id": "e2333778a880",
+  "cat": "AI Models & LLMs",
+  "t": "The Mind of a DeepSeek Engineer",
+  "d": "2026-12-28T19:51+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 3,
+  "sum": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 545 # Comments: 266",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+   ]
+  ]
+ },
+ {
+  "id": "147f39d6b3d9",
+  "cat": "AI Agents",
+  "t": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+  "d": "2026-12-28T19:00+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 7,
+  "sum": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "919cf138cf12",
+  "cat": "Security",
+  "t": "Major breach of Ansible's official registry",
+  "d": "2026-12-28T17:00+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 3,
+  "sum": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 550 # Comments: 143",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://lava.security/blog/ansible-galaxy-compromise"
+   ]
+  ]
+ },
+ {
+  "id": "f54a3a85cc73",
+  "cat": "AI Agents",
+  "t": "Is that allowed? Authentication and authorization in Model Context Protocol",
+  "d": "2026-12-28T15:00+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "Stack Overflow Blog",
+  "sc": 7,
+  "sum": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.",
+  "src": [
+   [
+    "Stack Overflow Blog",
+    "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"
+   ]
+  ]
+ },
+ {
+  "id": "535832d7115b",
+  "cat": "Security",
+  "t": "2026 was the year that AI changed security forever",
+  "d": "2026-12-28T13:00+00:00",
+  "dl": "28 Dec 2026",
+  "s": "auto",
+  "sl": "Ars Technica",
+  "sc": 4,
+  "sum": "The good, the bad, and the hype of AI's role in today's security regimens.",
+  "src": [
+   [
+    "Ars Technica",
+    "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+   ]
+  ]
+ },
+ {
   "id": "67a10fe544af",
   "cat": "AI Research",
   "t": "Monday Is for Decisions, Not Research",
@@ -18,7 +477,7 @@
  },
  {
   "id": "851e48afdb95",
-  "cat": "AI Agents",
+  "cat": "AI Coding Tools",
   "t": "Did Claude Code and Codex read the same version of the brief?",
   "d": "2026-12-28T08:30+00:00",
   "dl": "28 Dec 2026",
@@ -171,7 +630,7 @@
  },
  {
   "id": "84aa242ef6c6",
-  "cat": "Security",
+  "cat": "AI Agents",
   "t": "Securing AI's Bridge: Docker and MCP Safety",
   "d": "2026-12-28T08:23+00:00",
   "dl": "28 Dec 2026",
