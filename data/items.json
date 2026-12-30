@@ -1,5 +1,379 @@
 [
  {
+  "id": "9c75dc20ccbf",
+  "cat": "AI Automation",
+  "t": "Temporal.io vs Cadence vs AWS Step Functions: Distributed Workflow Orchestration & State Durability",
+  "d": "2026-12-30T08:16+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 4,
+  "sum": "Temporal.io vs Cadence vs AWS Step Functions: Distributed Workflow Orchestration & State Durability Executive Summary & Decision Matrix All three systems solve the same core problem — durable execution: a workflow function's logical progress is checkpointed to durable storage so…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/grfdsasdvef/temporalio-vs-cadence-vs-aws-step-functions-distributed-workflow-orchestration-state-durability-1nn9"
+   ]
+  ]
+ },
+ {
+  "id": "76b34d93c548",
+  "cat": "AI Research",
+  "t": "Following the AI spending through five filings, and where each number sits",
+  "d": "2026-12-30T08:16+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "The numbers people argue about in AI spending have an exact place in a filing: a numbered note, a line in the cash flow statement, or a proposal in a proxy statement. Here are five of them, and where in the filing each one is. The aim is that you can find the same kind of number…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/alphaanalyst/following-the-ai-spending-through-five-filings-and-where-each-number-sits-2m6a"
+   ]
+  ]
+ },
+ {
+  "id": "ecf4e1c4420c",
+  "cat": "AI Models & LLMs",
+  "t": "25,000 Humanoid Robots Shipped, 98% Factory Accuracy & EU AI Act Dec 2026 Rules (Dec 30, 2026 · 3 PM IST)",
+  "d": "2026-12-30T08:15+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "Physical AI just graduated from demo videos to real factory floors—just as Europe's newest AI compliance rules kick in. For years, humanoid robotics meant viral backflip demos and distant 2030 timelines. In 2026, physical AI crossed the line into commercial shipments, factory…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/jhparmar/25000-humanoid-robots-shipped-98-factory-accuracy-eu-ai-act-dec-2026-rules-dec-30-2026-3-olj"
+   ]
+  ]
+ },
+ {
+  "id": "94c1c7e668a4",
+  "cat": "AI Models & LLMs",
+  "t": "Siray AI API Quickstart: Text, Image, Video and Music",
+  "d": "2026-12-30T08:14+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 6,
+  "sum": "The Siray AI API quickstart below runs four kinds of generation from one Node.js script: a Claude Haiku 5.5 text reply, a Nano Banana 2 Lite image, a 5-second Wan 3.0 video and a MiniMax Music 3.0 track. On Siray AI the four calls cost about $0.52 in total at the prices we…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/sirayb96080876b90914/siray-ai-api-quickstart-text-image-video-and-music-4bin"
+   ]
+  ]
+ },
+ {
+  "id": "9df537c54be2",
+  "cat": "AI Models & LLMs",
+  "t": "Stop Forcing $15/Mo Subscriptions: How $1.50 Passes Win AI Search",
+  "d": "2026-12-30T08:14+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "TL;DR: AI search engines like ChatGPT and Perplexity prioritize software tools that explicitly expose low-barrier pricing options when users search for \"tools without monthly subscriptions.\" By offering a transparent $1.50 24-hour pass alongside a free tier and declaring it…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/ruslanower/stop-forcing-15mo-subscriptions-how-150-passes-win-ai-search-1pcp"
+   ]
+  ]
+ },
+ {
+  "id": "7a5b363bdcda",
+  "cat": "AI Automation",
+  "t": "Photo In, Meme Video Out: A Practical Workflow and Checklist",
+  "d": "2026-12-30T08:13+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "If you have ever wanted to be inside a trending meme video instead of just watching it, the usual workflow is annoying: film yourself copying the moves, then edit and sync everything. The alternative is to start from photos you already have and let an AI template supply the…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/xi_jin_15ab7ba2fd3879df12/photo-in-meme-video-out-a-practical-workflow-and-checklist-270m"
+   ]
+  ]
+ },
+ {
+  "id": "720bdfebd90e",
+  "cat": "AI Research",
+  "t": "Introducing Celeus: AI-Assisted Statistical Analysis in R",
+  "d": "2026-12-30T08:13+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "Hello DEV Community! 👋 We're Celeus — an AI-assisted statistical analysis tool for researchers, built around R. The problem Choosing the right statistical test is where many analyses go wrong. The data might be paired or independent, normal or skewed, with equal or unequal…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/celeusai/introducing-celeus-ai-assisted-statistical-analysis-in-r-26bh"
+   ]
+  ]
+ },
+ {
+  "id": "2906751741f1",
+  "cat": "Gen AI (Image/Video/Voice)",
+  "t": "SenseNova U1.5 Prompt Guide: From Brief to Render JSON",
+  "d": "2026-12-30T08:12+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "The shortest SenseNova U1.6 prompt guide starts with one script, not a setting on the model: Image PE sends a short brief to an OpenAI-compatible Responses API and prints one JSON object — Render JSON — which you then hand to the text-to-image entrypoint as the prompt. U1.6…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/opensensenova/sensenova-u15-prompt-guide-from-brief-to-render-json-4jlm"
+   ]
+  ]
+ },
+ {
+  "id": "cb453ddfd596",
+  "cat": "AI Automation",
+  "t": "Make.com vs Zapier + ElevenLabs in 2026: The No-Code Creator Stack That Cut My Costs by 70%",
+  "d": "2026-12-30T08:12+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "If you run a solo content operation, a faceless YouTube Shorts channel, or a lean creator business in 2026, your SaaS bill can quietly balloon past $150–$300/month before you even realize it. Most creators start with the default names everyone recommends — Zapier for automation,…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/nguyen_phuoc_an/makecom-vs-zapier-elevenlabs-in-2026-the-no-code-creator-stack-that-cut-my-costs-by-70-4lm1"
+   ]
+  ]
+ },
+ {
+  "id": "0625c15f5392",
+  "cat": "AI Research",
+  "t": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+  "d": "2026-12-30T07:52+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 2,
+  "sum": "Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It supports native plugins and a QuickJS runtime for JavaScript plugins. Scope…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "6ba2069a85ca",
+  "cat": "Security",
+  "t": "Companies gave AI agents power they’re struggling to take back",
+  "d": "2026-12-30T06:30+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 12,
+  "sum": "AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/"
+   ]
+  ]
+ },
+ {
+  "id": "2d22d543fc6c",
+  "cat": "Security",
+  "t": "Phishers favor free services provided by Google and Cloudflare",
+  "d": "2026-12-30T06:00+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 2,
+  "sum": "PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services. Almost a third of phishing sits on free platforms (Source: PhishEye)…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/"
+   ]
+  ]
+ },
+ {
+  "id": "34be11e323fe",
+  "cat": "Security",
+  "t": "Security teams rate human threat hunters above LLMs for catching new attacks",
+  "d": "2026-12-30T05:00+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 4,
+  "sum": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/"
+   ]
+  ]
+ },
+ {
+  "id": "5d15ba3af120",
+  "cat": "AI Models & LLMs",
+  "t": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "d": "2026-12-30T04:39+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 3,
+  "sum": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 279 # Comments: 129",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+   ]
+  ]
+ },
+ {
+  "id": "1651f3127d97",
+  "cat": "Gen AI (Image/Video/Voice)",
+  "t": "Jarvis",
+  "d": "2026-12-30T01:28+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "Simon Willison",
+  "sc": 6,
+  "sum": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+  "src": [
+   [
+    "Simon Willison",
+    "https://simonwillison.net/2026/Dec/30/jarvis/"
+   ]
+  ]
+ },
+ {
+  "id": "3935416eb397",
+  "cat": "AI Models & LLMs",
+  "t": "ChatGPT is not your friend",
+  "d": "2026-12-30T01:09+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 2,
+  "sum": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 185 # Comments: 200",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"
+   ]
+  ]
+ },
+ {
+  "id": "fe00794231f4",
+  "cat": "AI Models & LLMs",
+  "t": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "d": "2026-12-30T00:02+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 2,
+  "sum": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+   ]
+  ]
+ },
+ {
+  "id": "f8c877cc7fa4",
+  "cat": "AI Research",
+  "t": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+  "d": "2026-12-29T23:02+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 2,
+  "sum": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper,…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+   ]
+  ]
+ },
+ {
+  "id": "c1f93a77e919",
+  "cat": "AI Agents",
+  "t": "QCon AI New York 2026: The Future of the Engineering Org",
+  "d": "2026-12-29T18:06+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 4,
+  "sum": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "ba1488b8e819",
+  "cat": "AI Models & LLMs",
+  "t": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "d": "2026-12-29T15:45+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 3,
+  "sum": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 510 # Comments: 133",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://github.com/simeronAI/marlin"
+   ]
+  ]
+ },
+ {
+  "id": "711573dcb633",
+  "cat": "AI Models & LLMs",
+  "t": "Anthropic removes Claude feature that silently scanned your devices",
+  "d": "2026-12-29T11:11+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 6,
+  "sum": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+   ]
+  ]
+ },
+ {
+  "id": "9b6afe853cdf",
+  "cat": "AI Agents",
+  "t": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+  "d": "2026-12-29T11:00+00:00",
+  "dl": "29 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 8,
+  "sum": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
   "id": "f3b11a804906",
   "cat": "AI Agents",
   "t": "3 Debugging Habits That Fix Most Agent Failures",
