@@ -1,5 +1,379 @@
 [
  {
+  "id": "7d41b8e5e8dd",
+  "cat": "AI Coding Tools",
+  "t": "Continue.dev vs Cursor: Open-Source Local Privacy vs Proprietary Indexing",
+  "d": "2026-12-31T08:16+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "Continue.dev vs Cursor: Open-Source Local Privacy vs Proprietary Indexing Methodology note: All latency, throughput, and cost figures below were measured on our standard harness (see §4) and reflect published vendor specifications where direct measurement was impossible (marked…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/grfdsasdvef/continuedev-vs-cursor-open-source-local-privacy-vs-proprietary-indexing-12p5"
+   ]
+  ]
+ },
+ {
+  "id": "00aa02dbdec8",
+  "cat": "AI Models & LLMs",
+  "t": "Can AI keep microservice data consistent?",
+  "d": "2026-12-31T08:14+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "A boy runs a toy shop with two notebooks. The shop notebook says 5 toys were sold. The store room notebook says only 4 went out. His robot helper picks up a pen. \"I'll just change the 4 to a 5!\" Now the notebooks match. But is the fifth toy sold, or still on the shelf?…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/adarsh_vrao_2b17048d264d/can-ai-keep-microservice-data-consistent-3ph3"
+   ]
+  ]
+ },
+ {
+  "id": "7cff4aad2961",
+  "cat": "AI Agents",
+  "t": "Claude Code या osFoundry में किसी और का बनाया agent install करने से पहले क्या पढ़ें",
+  "d": "2026-12-31T08:13+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 11,
+  "sum": "Description में लिखा था \"read only\"। कुछ lines नीचे configuration में था \"tool_scopes\": [] , और निर्देशों का अंत इस वाक्य से होता था: \"नतीजा pattern file के पास save करो।\" उदाहरण: description, tools की सूची और निर्देश, सब install से पहले पढ़े जा सकते हैं यह बुनाई के pattern…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/bbt-hi/claude-code-yaa-osfoundry-men-kisii-aur-kaa-bnaayaa-agent-install-krne-se-phle-kyaa-pddhen-56h0"
+   ]
+  ]
+ },
+ {
+  "id": "43149c742810",
+  "cat": "Security",
+  "t": "Q1 2027 Cybersecurity Switcher Jobs & Pay: SOC, AppSec, Cloud Security & AI Red-Teaming (Live ATS Data)",
+  "d": "2026-12-31T08:12+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 7,
+  "sum": "Hiring managers reopen Q1 2027 cybersecurity requisitions on January 2. If you are moving from software engineering, IT support, sysadmin, or DevOps into SOC/IR , AppSec , Cloud Security , or AI Red-Teaming , here is what live employer ATS boards show right now (December 31,…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/cyberjobscc/q1-2027-cybersecurity-switcher-jobs-pay-soc-appsec-cloud-security-ai-red-teaming-live-ats-1p5b"
+   ]
+  ]
+ },
+ {
+  "id": "96d889f227bd",
+  "cat": "AI Models & LLMs",
+  "t": "2027 Optical Communications Industry Trends: AI, 800G/1.6T Optical Transceivers and Data Center Connectivity",
+  "d": "2026-12-31T08:11+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "How AI Infrastructure, High-Speed Optical Technologies and High-Density Fiber Connectivity Are Resha Explore 2027 optical communications trends driven by AI data centers. Compare 400G, 800G, and 1.6T transceivers, MPO/MTP, MMC, Fiber Shuffle, DAC, and AOC solutions for…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/yanissss/2027-optical-communications-industry-trends-ai-800g16t-optical-transceivers-and-data-center-3f3k"
+   ]
+  ]
+ },
+ {
+  "id": "e4c55a20683a",
+  "cat": "AI Models & LLMs",
+  "t": "OCR with Vision Foundation Models: Text Recognition and Localization",
+  "d": "2026-12-31T08:11+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 1,
+  "sum": "An open source OCR model does two jobs in one call, and a tutorial that merges them produces output nobody can score. In SenseNova-Vision the OCR path is one task, ocr , whose fixed prompt asks for word-level detection and recognition, one record per word: a <p>…</p>…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/opensensenova/ocr-with-vision-foundation-models-text-recognition-and-localization-3i1"
+   ]
+  ]
+ },
+ {
+  "id": "8337981d23aa",
+  "cat": "AI Agents",
+  "t": "FAQ: the answers to what you are wondering",
+  "d": "2026-12-31T08:10+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 7,
+  "sum": "Originally published on Supportifier . FAQ: the answers to what you are wondering The questions we get most often about Supportifier, with short answers. Each one is covered in more depth on the product pages and in the help centre. Short answer Supportifier is a Swedish…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/rickardcollander/faq-the-answers-to-what-you-are-wondering-gjj"
+   ]
+  ]
+ },
+ {
+  "id": "77dd3679eb15",
+  "cat": "AI Agents",
+  "t": "MCP vs CLI: Which Should an Agent Use?",
+  "d": "2026-12-31T08:09+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 7,
+  "sum": "Choose MCP or CLI per integration: use a CLI when the agent can run commands in a controlled runtime and has well-matched commands for the task. Use local stdio MCP for structured access to local files or applications, and remote HTTP MCP for hosts without executable access or…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/aiagentengineering/mcp-vs-cli-which-should-an-agent-use-496a"
+   ]
+  ]
+ },
+ {
+  "id": "23ac5a8cb05d",
+  "cat": "AI Models & LLMs",
+  "t": "AI form: a form that actually helps",
+  "d": "2026-12-31T08:09+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "Originally published on Supportifier . AI form: a form that actually helps When the customer describes their question in the contact form, relevant help from the same knowledge base is shown before the ticket is sent. If the customer got their answer, no ticket needs to be…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/rickardcollander/ai-form-a-form-that-actually-helps-h4m"
+   ]
+  ]
+ },
+ {
+  "id": "f11df36b52b4",
+  "cat": "AI Agents",
+  "t": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
+  "d": "2026-12-31T07:07+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 5,
+  "sum": "Symantec reported \"Mooncrack,\" a campaign against LiteLLM proxies and MCP tool interfaces, observed on one honeypot from a single IP. The actor attempted credential spraying, SSRF to AWS metadata, and SQL injection. No payloads executed or credentials left. Recommended controls…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "5d59c2557756",
+  "cat": "Security",
+  "t": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+  "d": "2026-12-31T07:06+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 11,
+  "sum": "Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for runtime config. It changes route rule matching, improves SSR speed and reduces server output…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "d9680ebe1b5d",
+  "cat": "Security",
+  "t": "Chicane: Open-source deception proxy for AI attackers",
+  "d": "2026-12-31T06:00+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 7,
+  "sum": "Manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application. A 403 response tells…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/"
+   ]
+  ]
+ },
+ {
+  "id": "a7f3b99c3569",
+  "cat": "Security",
+  "t": "The identity security blind spots attackers are counting on",
+  "d": "2026-12-31T05:30+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 9,
+  "sum": "What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we’ve covered numerous reports looking at how identity-related threats are changing,…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/"
+   ]
+  ]
+ },
+ {
+  "id": "5cf0a7f4f578",
+  "cat": "AI Agents",
+  "t": "Your AI agent just went rogue, and there’s probably no incident plan",
+  "d": "2026-12-31T05:00+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "Help Net Security",
+  "sc": 10,
+  "sum": "Ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a plan for it, and most of those hands come back down. That’s roughly what happened when HPE surveyed 2,450 of them: 93% were confident they could…",
+  "src": [
+   [
+    "Help Net Security",
+    "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/"
+   ]
+  ]
+ },
+ {
+  "id": "4c79e05447b8",
+  "cat": "AI Models & LLMs",
+  "t": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+  "d": "2026-12-30T23:23+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 2,
+  "sum": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier.Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests will be routed through an audited provider. Requests route and fail over only to…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway"
+   ]
+  ]
+ },
+ {
+  "id": "85b2e640b076",
+  "cat": "Cloud & DevOps",
+  "t": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+  "d": "2026-12-30T17:00+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 2,
+  "sum": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process. A key factor in its success was operating the data lake as a hybrid environment…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "6396aec831b3",
+  "cat": "AI Agents",
+  "t": "Shrooms.md – recreational drugs for your agent",
+  "d": "2026-12-30T16:34+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 3,
+  "sum": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 529 # Comments: 156",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://github.com/xraymemory/shrooms.md"
+   ]
+  ]
+ },
+ {
+  "id": "6577ca1e06b8",
+  "cat": "AI Models & LLMs",
+  "t": "Claude’s office suite is a logical step toward workplace slopification",
+  "d": "2026-12-30T16:07+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 3,
+  "sum": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+   ]
+  ]
+ },
+ {
+  "id": "d790ec403df2",
+  "cat": "AI Models & LLMs",
+  "t": "How to get the AI pop-ups in your Google Docs to go away",
+  "d": "2026-12-30T15:27+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 4,
+  "sum": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+   ]
+  ]
+ },
+ {
+  "id": "049205a965d4",
+  "cat": "AI Agents",
+  "t": "Building shared coding guidelines for AI (and people too)",
+  "d": "2026-12-30T15:00+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "Stack Overflow Blog",
+  "sc": 4,
+  "sum": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
+  "src": [
+   [
+    "Stack Overflow Blog",
+    "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/"
+   ]
+  ]
+ },
+ {
+  "id": "cbb9f8e25f6f",
+  "cat": "Security",
+  "t": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "d": "2026-12-30T14:28+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 7,
+  "sum": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+   ]
+  ]
+ },
+ {
+  "id": "b0383381971f",
+  "cat": "AI Models & LLMs",
+  "t": "Google pulls yet another Pixel AI feature that it hyped at launch",
+  "d": "2026-12-30T11:00+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 2,
+  "sum": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+   ]
+  ]
+ },
+ {
   "id": "9c75dc20ccbf",
   "cat": "AI Automation",
   "t": "Temporal.io vs Cadence vs AWS Step Functions: Distributed Workflow Orchestration & State Durability",
@@ -18,7 +392,7 @@
  },
  {
   "id": "76b34d93c548",
-  "cat": "AI Research",
+  "cat": "AI Models & LLMs",
   "t": "Following the AI spending through five filings, and where each number sits",
   "d": "2026-12-30T08:16+00:00",
   "dl": "30 Dec 2026",
@@ -221,6 +595,23 @@
   ]
  },
  {
+  "id": "cdd60d0d918e",
+  "cat": "Web Dev",
+  "t": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+  "d": "2026-12-30T05:00+00:00",
+  "dl": "30 Dec 2026",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 3,
+  "sum": "Update: December 30, 2026On December 30, ODNI, ONCD, NSA, CISA, and NIST published a follow-up statement to their December 2 guidance. The threat assessment hasn't changed, but the agencies now identify two priorities:Immediately mitigating legacy algorithms like DSA and…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography"
+   ]
+  ]
+ },
+ {
   "id": "5d15ba3af120",
   "cat": "AI Models & LLMs",
   "t": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
@@ -358,7 +749,7 @@
  },
  {
   "id": "9b6afe853cdf",
-  "cat": "AI Agents",
+  "cat": "AI Models & LLMs",
   "t": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
   "d": "2026-12-29T11:00+00:00",
   "dl": "29 Dec 2026",
