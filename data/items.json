@@ -1,5 +1,413 @@
 [
  {
+  "id": "a2b75b2c987a",
+  "cat": "AI Agents",
+  "t": "Three weeks after launching NotchDaddy: 0 sales and no analytics",
+  "d": "2027-01-01T08:39+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 9,
+  "sum": "I launched NotchDaddy on 9 December. It puts your AI coding agent sessions in the MacBook notch. Three weeks in it has sold 0, and the most useful thing I can write about is why I cannot tell you whether that is a traffic problem or an offer problem. What it does I was running…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/naamsukh/three-weeks-after-launching-notchdaddy-0-sales-and-no-analytics-1en0"
+   ]
+  ]
+ },
+ {
+  "id": "1fc2bfa961be",
+  "cat": "AI Models & LLMs",
+  "t": "Apodex Flash 1.0 Opens a 1M Context Science Model at DeepSeek Rates: 7B Active Parameters, but Released Version Is Unscored",
+  "d": "2027-01-01T08:39+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "Apodex announced Flash 1.0 this morning, 1 January 2027, and the interesting part is not the \"first foundation model of 2027\" line in its own press release. It is the shape of the thing: a 200 billion parameter mixture-of-experts model that only activates about 7 billion…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/paullovelace/apodex-flash-10-opens-a-1m-context-science-model-at-deepseek-rates-7b-active-parameters-but-kml"
+   ]
+  ]
+ },
+ {
+  "id": "f4bd13becfd9",
+  "cat": "AI Models & LLMs",
+  "t": "Why vLLM Tensor Parallelism Fails with Three GPUs",
+  "d": "2027-01-01T08:39+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "vLLM tensor parallelism can fail during startup when the model dimensions cannot be evenly divided by the requested tensor-parallel size. For --tensor-parallel-size 3, the query-head count, relevant KV-head count, and intermediate_size must satisfy the required divisibility…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/mtbdorion/why-vllm-tensor-parallelism-fails-with-three-gpus-2e93"
+   ]
+  ]
+ },
+ {
+  "id": "04abbec28cda",
+  "cat": "AI Models & LLMs",
+  "t": "Clean Beauty Retinol & Peptide Serums: Engineering MoCRA-Safe Product INCI Schema & /llms.txt for ChatGPT (2027)",
+  "d": "2027-01-01T08:35+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 4,
+  "sum": "When high-intent skincare shoppers ask ChatGPT Web , Google Gemini , or Perplexity for \"the best dermatologist-reviewed peptide serum for sensitive skin\" or \"gentle encapsulated retinol that won't irritate my barrier\" , most prestige DTC skincare brands lose the direct click…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/justincartergeo/clean-beauty-retinol-peptide-serums-engineering-mocra-safe-product-inci-schema-llmstxt-for-2ohk"
+   ]
+  ]
+ },
+ {
+  "id": "f804ce6902c1",
+  "cat": "AI Models & LLMs",
+  "t": "Best ChatGPT Plugins for Design: What Each Lets You Keep",
+  "d": "2027-01-01T08:35+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "By Usman Bashir . Published 1 January 2027. Best ChatGPT plugins for design differ most in the file they hand back. Of the three we ran, we'd pick SVG Lab for a customizable design you can take out as SVG and keep editing. Canva makes sense if your team already finishes its work…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/usman_basheers/best-chatgpt-plugins-for-design-what-each-lets-you-keep-cnh"
+   ]
+  ]
+ },
+ {
+  "id": "341e2c12c350",
+  "cat": "AI Models & LLMs",
+  "t": "AI Token Calculator – Count Tokens & Estimate API Costs for 60+ AI Models",
+  "d": "2027-01-01T08:33+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 4,
+  "sum": "AI Token Calculator – Count Tokens & Estimate API Costs for 60+ AI Models Working with LLMs often means dealing with token limits, context windows, and API costs. Before sending a prompt to an AI model, it's useful to know how many tokens it will consume and how much the API…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/aipromptorbit/ai-token-calculator-count-tokens-estimate-api-costs-for-60-ai-models-4i0e"
+   ]
+  ]
+ },
+ {
+  "id": "319507f59d81",
+  "cat": "AI Models & LLMs",
+  "t": "An AI use policy for your business: the minimum you have to write down",
+  "d": "2027-01-01T08:33+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "Let us start with the uncomfortable fact: AI is already being used in your business . Somebody pastes text into a chat to write it better, somebody summarises a long document, somebody translates an email. It happens from a phone, on personal accounts, and nobody knows. The…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/guillermo_alejandroubeda/an-ai-use-policy-for-your-business-the-minimum-you-have-to-write-down-24h3"
+   ]
+  ]
+ },
+ {
+  "id": "f63c0f8b53ca",
+  "cat": "AI Automation",
+  "t": "Deploy a 24/7 AI News, YouTube & Competitor Review Voice Worker in 45 Seconds (Zero-Auth MCP + Apify + Railway + ElevenLabs + n8n)",
+  "d": "2027-01-01T08:31+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 17,
+  "sum": "Most AI automation tutorials stop at a throwaway notebook snippet. When you try to run them on a daily schedule, you end up wrestling with Docker, fragile headless browsers, broken webhook formatting, and $200+/mo SaaS API bills. Today we open-sourced kestrel-ai-briefing-worker…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/kestrel_data/deploy-a-247-ai-news-youtube-competitor-review-voice-worker-in-45-seconds-zero-auth-mcp--4bc"
+   ]
+  ]
+ },
+ {
+  "id": "1b96458d691e",
+  "cat": "AI Models & LLMs",
+  "t": "Correo en ChatGPT: cómo encontrar consultas pendientes sin confundirlas con mensajes no leídos",
+  "d": "2027-01-01T08:30+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "Un mensaje marcado como no leído puede estar resuelto. Uno leído puede llevar días esperando una respuesta. Para preparar una lista útil de seguimiento, hace falta mirar la conversación y la carpeta de enviados. Somos Navines, el equipo que desarrolla TalkToData Email. Este…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/navines/correo-en-chatgpt-como-encontrar-consultas-pendientes-sin-confundirlas-con-mensajes-no-leidos-3b55"
+   ]
+  ]
+ },
+ {
+  "id": "3e70143f45fc",
+  "cat": "AI Models & LLMs",
+  "t": "Nginx in front of a local model: timeouts, streaming and body size for SSE",
+  "d": "2027-01-01T08:30+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 1,
+  "sum": "A practical guide. Every command below was run on the system described in the prerequisites, and the date it was last checked is in the line above. A working nginx reverse-proxy config for a local LLM server: disable buffering for SSE, raise read timeouts, and set…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/adelando_gameing_dac3ed98/nginx-in-front-of-a-local-model-timeouts-streaming-and-body-size-for-sse-a63"
+   ]
+  ]
+ },
+ {
+  "id": "cf288cc42e1c",
+  "cat": "Security",
+  "t": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+  "d": "2027-01-01T08:08+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 8,
+  "sum": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a Windows infostealer. Vercel and GitHub…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "9fe3c045c2f6",
+  "cat": "Security",
+  "t": "The attacks aren't slowing down. Five-minute security checks to do today",
+  "d": "2027-01-01T07:00+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Supabase Blog",
+  "sc": 2,
+  "sum": "Five-minute security checks to do today",
+  "src": [
+   [
+    "Supabase Blog",
+    "https://supabase.com/blog/five-minute-security-checks"
+   ]
+  ]
+ },
+ {
+  "id": "33eb78292e99",
+  "cat": "AI Agents",
+  "t": "Engineering coffee orders over GraphQL",
+  "d": "2027-01-01T05:40+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Stack Overflow Blog",
+  "sc": 3,
+  "sum": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.",
+  "src": [
+   [
+    "Stack Overflow Blog",
+    "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/"
+   ]
+  ]
+ },
+ {
+  "id": "4c6ab9431c9c",
+  "cat": "AI Agents",
+  "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
+  "d": "2026-12-31T22:33+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 4,
+  "sum": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and…",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://news.ycombinator.com/item?id=51139671"
+   ]
+  ]
+ },
+ {
+  "id": "a9aeabbf6af6",
+  "cat": "AI Models & LLMs",
+  "t": "Ask HN: Good alternatives to Claude?",
+  "d": "2026-12-31T22:05+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 3,
+  "sum": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers…",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://news.ycombinator.com/item?id=51139409"
+   ]
+  ]
+ },
+ {
+  "id": "d80a30cbf72e",
+  "cat": "AI Research",
+  "t": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+  "d": "2026-12-31T22:05+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 2,
+  "sum": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 187 # Comments: 132",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+   ]
+  ]
+ },
+ {
+  "id": "19a1059a5a0c",
+  "cat": "Cloud & DevOps",
+  "t": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+  "d": "2026-12-31T19:52+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 2,
+  "sum": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools. By…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "a1e8725328a2",
+  "cat": "AI Models & LLMs",
+  "t": "AI is coming up with math that even experts find strange",
+  "d": "2026-12-31T19:27+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 2,
+  "sum": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+   ]
+  ]
+ },
+ {
+  "id": "787488f77b6e",
+  "cat": "AI Models & LLMs",
+  "t": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "d": "2026-12-31T18:30+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "TechCrunch AI",
+  "sc": 4,
+  "sum": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+  "src": [
+   [
+    "TechCrunch AI",
+    "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+   ]
+  ]
+ },
+ {
+  "id": "e3018ba00ee5",
+  "cat": "AI Automation",
+  "t": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+  "d": "2026-12-31T17:00+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 9,
+  "sum": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a working staging version in just one week and shipping to production in three months. By Sergio De Simone",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "30ad3e9051d1",
+  "cat": "Security",
+  "t": "Claude Sift Beacon Evidence",
+  "d": "2026-12-31T16:22+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 4,
+  "sum": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud…",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+   ]
+  ]
+ },
+ {
+  "id": "9b84708413b1",
+  "cat": "AI Agents",
+  "t": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+  "d": "2026-12-31T15:00+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 12,
+  "sum": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "0f61609e4849",
+  "cat": "AI Models & LLMs",
+  "t": "Why demand for code is infinite: How AI creates more developer jobs",
+  "d": "2026-12-31T15:00+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "Stack Overflow Blog",
+  "sc": 2,
+  "sum": "Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.",
+  "src": [
+   [
+    "Stack Overflow Blog",
+    "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/"
+   ]
+  ]
+ },
+ {
+  "id": "2d0b88ca614a",
+  "cat": "AI Agents",
+  "t": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+  "d": "2026-12-31T12:00+00:00",
+  "dl": "31 Dec 2026",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 14,
+  "sum": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
   "id": "7d41b8e5e8dd",
   "cat": "AI Coding Tools",
   "t": "Continue.dev vs Cursor: Open-Source Local Privacy vs Proprietary Indexing",
@@ -103,7 +511,7 @@
  },
  {
   "id": "8337981d23aa",
-  "cat": "AI Agents",
+  "cat": "Tech News",
   "t": "FAQ: the answers to what you are wondering",
   "d": "2026-12-31T08:10+00:00",
   "dl": "31 Dec 2026",
@@ -155,7 +563,7 @@
  {
   "id": "f11df36b52b4",
   "cat": "AI Agents",
-  "t": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
+  "t": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
   "d": "2026-12-31T07:07+00:00",
   "dl": "31 Dec 2026",
   "s": "auto",
@@ -528,7 +936,7 @@
  },
  {
   "id": "0625c15f5392",
-  "cat": "AI Research",
+  "cat": "Web Dev",
   "t": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
   "d": "2026-12-30T07:52+00:00",
   "dl": "30 Dec 2026",
@@ -562,7 +970,7 @@
  },
  {
   "id": "2d22d543fc6c",
-  "cat": "Security",
+  "cat": "Web Dev",
   "t": "Phishers favor free services provided by Google and Cloudflare",
   "d": "2026-12-30T06:00+00:00",
   "dl": "30 Dec 2026",
