@@ -1,5 +1,362 @@
 [
  {
+  "id": "0ae58e8b6723",
+  "cat": "AI Automation",
+  "t": "Before Building More AI Features, Ask What Businesses Actually Need",
+  "d": "2027-01-02T07:59+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "This article was drafted with AI assistance. We build an AI platform for small businesses, and we have a confession to make: we have not yet asked enough businesses what they need. We have a working prototype demonstration. We have a controlled workflow that drafts replies from…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/elarigent/before-building-more-ai-features-ask-what-businesses-actually-need-455a"
+   ]
+  ]
+ },
+ {
+  "id": "d7752c3c7bcb",
+  "cat": "AI Models & LLMs",
+  "t": "AI Engineers Need Data Engineers More Than They Think",
+  "d": "2027-01-02T07:58+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "An AI model can be well-designed, well-trained and highly accurate. But if the data feeding it is incomplete, inconsistent or outdated, its performance will suffer. This is where Data Engineering becomes essential. AI Engineering focuses on building and deploying intelligent…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/sprinted_academy/ai-engineers-need-data-engineers-more-than-they-think-5d32"
+   ]
+  ]
+ },
+ {
+  "id": "ac3800d43157",
+  "cat": "AI Models & LLMs",
+  "t": "Model-Editor Fixtures: Check the Mapping, Not the Access Claim",
+  "d": "2027-01-02T07:58+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 1,
+  "sum": "An admin-UI test fixture can match its expected object and still be misread as proof of access. The narrower, checkable question is this: did a partial model record get normalized into form state according to the editor's documented field rules? That question matters to frontend…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/ivanharris859/model-editor-fixtures-check-the-mapping-not-the-access-claim-amn"
+   ]
+  ]
+ },
+ {
+  "id": "8a5c820b913d",
+  "cat": "AI Agents",
+  "t": "The agent remembers. Where does the memory live?",
+  "d": "2027-01-02T07:57+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "The agent frameworks got the \"build the agent\" part right. What they did not solve is the quieter question that a regulated team asks two weeks into a pilot: Where does the agent remember? An agent that is only as good as its last message is not an agent — it is a function. Real…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/vanigamiqcoder/the-agent-remembers-where-does-the-memory-live-4iph"
+   ]
+  ]
+ },
+ {
+  "id": "c6ffd6a14f71",
+  "cat": "AI Agents",
+  "t": "How AI Multi-Agent Systems Work (Notes Before Building One)",
+  "d": "2027-01-02T07:56+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 13,
+  "sum": "I am currently learning how AI multi-agent systems work, and I have not built one in code yet. Writing down the core concepts helps me check whether the architecture makes sense before I start experimenting with frameworks. Before looking at multi-agent setups, it helps to…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/vikoms/how-ai-multi-agent-systems-work-notes-before-building-one-1m33"
+   ]
+  ]
+ },
+ {
+  "id": "a6f201318922",
+  "cat": "AI Automation",
+  "t": "Why I Built an AI Software Factory for a Solo Production Site (and the 5 Stages of Automation)",
+  "d": "2027-01-02T07:56+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 5,
+  "sum": "Over a single month late last year, 77 updates shipped to my solo production site, abulhasanlakhani.com . And for almost all of them, nothing moved until I sat down at my desk in Sydney, opened my laptop, and drove the work by hand. That sounds fine until you look at what those…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/abulhasanlakhani/why-i-built-an-ai-software-factory-for-a-solo-production-site-and-the-5-stages-of-automation-m3i"
+   ]
+  ]
+ },
+ {
+  "id": "1d0bdca24a10",
+  "cat": "AI Automation",
+  "t": "Comparing Open Scholarly Citation APIs in 2027: OpenAlex, CrossRef, Semantic Scholar & Scite Alternatives",
+  "d": "2027-01-02T07:56+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 2,
+  "sum": "When researchers and developers build literature-review workflows—or look for alternatives to paid citation-stance platforms like Scite.ai—the first question is always the same: which open academic APIs actually give reliable citation metadata and retraction signals? In 2027,…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/jeckzhou/comparing-open-scholarly-citation-apis-in-2027-openalex-crossref-semantic-scholar-scite-39a7"
+   ]
+  ]
+ },
+ {
+  "id": "3d2c9b583f7e",
+  "cat": "AI Models & LLMs",
+  "t": "Pricing a batch photo restorer: why I charge per job, not per photo",
+  "d": "2027-01-02T07:54+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 1,
+  "sum": "Disclosure first: I make Hereagain, so this is a maker's write-up and not an independent review. It was drafted with the help of an AI assistant and checked by me. Most photo restorers price per photo. That works for one treasured portrait. It falls apart when someone turns up…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/shipshapetools/pricing-a-batch-photo-restorer-why-i-charge-per-job-not-per-photo-333j"
+   ]
+  ]
+ },
+ {
+  "id": "359958b51cca",
+  "cat": "AI Agents",
+  "t": "The refusals have a date on them",
+  "d": "2027-01-02T07:53+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "DEV (AI tag)",
+  "sc": 3,
+  "sum": "Most \"AI does hardware\" posts show the wins. The demo where the agent routed the board. The Pico that came out Gerbers in half an hour. We're going to post the other half. In InnoSynth EDA Studio, a refusal is not a log line that fades into the scroll. It has a timestamp. It has…",
+  "src": [
+   [
+    "DEV (AI tag)",
+    "https://dev.to/vanigamiqcoder/the-refusals-have-a-date-on-them-8m1"
+   ]
+  ]
+ },
+ {
+  "id": "7aa53ac16629",
+  "cat": "AI Coding Tools",
+  "t": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
+  "d": "2027-01-02T05:05+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 1,
+  "sum": "Unstable Build has released Rune, a GPU-accelerated, character-grid IDE written in Go, under the GPLv3. Its terminal performs comparably to Alacritty and Ghostty in vtebench tests. Extensions use a gRPC API. An optional contributor revenue-share program exists, but its terms are…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
+  "id": "51d23a277cd2",
+  "cat": "Security",
+  "t": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "d": "2027-01-01T21:55+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 3,
+  "sum": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+   ]
+  ]
+ },
+ {
+  "id": "16424d3f7c68",
+  "cat": "AI Research",
+  "t": "Detecting speech without AI in just 18 KiB of C",
+  "d": "2027-01-01T20:54+00:00",
+  "dl": "2 Jan 2027",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 4,
+  "sum": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 210 # Comments: 32",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://arxiv.org/abs/2612.49265"
+   ]
+  ]
+ },
+ {
+  "id": "953292800cf8",
+  "cat": "AI Models & LLMs",
+  "t": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "d": "2027-01-01T16:56+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 5,
+  "sum": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+   ]
+  ]
+ },
+ {
+  "id": "511a81fa11bc",
+  "cat": "AI Models & LLMs",
+  "t": "Newer Claude seems more willing to implement user tracking",
+  "d": "2027-01-01T16:38+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 3,
+  "sum": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 296 # Comments: 106",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+   ]
+  ]
+ },
+ {
+  "id": "0d418c92aa20",
+  "cat": "AI Models & LLMs",
+  "t": "The frustrations of Show HN in the AI age",
+  "d": "2027-01-01T15:42+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 2,
+  "sum": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 362 # Comments: 220",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://timjansen.id/p/feed/post/21"
+   ]
+  ]
+ },
+ {
+  "id": "5052687bd790",
+  "cat": "AI Agents",
+  "t": "No Dumb Questions: What is an MCP server and why do I care?",
+  "d": "2027-01-01T15:00+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Stack Overflow Blog",
+  "sc": 4,
+  "sum": "Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack's Director of Ecosystem Strategy Ben Marconi teaches us the basics of MCP servers and why they…",
+  "src": [
+   [
+    "Stack Overflow Blog",
+    "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/"
+   ]
+  ]
+ },
+ {
+  "id": "0cd76b46ab14",
+  "cat": "AI Agents",
+  "t": "Ask HN: What tools are you using to avoid AI lock in?",
+  "d": "2027-01-01T14:12+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 6,
+  "sum": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a…",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://news.ycombinator.com/item?id=51147014"
+   ]
+  ]
+ },
+ {
+  "id": "fd7000602dea",
+  "cat": "AI Models & LLMs",
+  "t": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+  "d": "2027-01-01T13:29+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 1,
+  "sum": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance (…",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://ooopsie.dev/"
+   ]
+  ]
+ },
+ {
+  "id": "a4b09ac8ea2b",
+  "cat": "AI Models & LLMs",
+  "t": "Ask HN: What career will you switch to when AI replaces developers?",
+  "d": "2027-01-01T13:04+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Hacker News (100+ pts)",
+  "sc": 2,
+  "sum": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 524 # Comments: 1040",
+  "src": [
+   [
+    "Hacker News (100+ pts)",
+    "https://news.ycombinator.com/item?id=51146328"
+   ]
+  ]
+ },
+ {
+  "id": "b9e991443f39",
+  "cat": "AI Models & LLMs",
+  "t": "Physical AI’s big year came with warning signs of a possible slowdown",
+  "d": "2027-01-01T12:00+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Ars Technica",
+  "sc": 2,
+  "sum": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+  "src": [
+   [
+    "Ars Technica",
+    "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+   ]
+  ]
+ },
+ {
+  "id": "d95701d90267",
+  "cat": "AI Research",
+  "t": "Presentation: Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications",
+  "d": "2027-01-01T11:00+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "InfoQ",
+  "sc": 2,
+  "sum": "Clara Matos explains how to build a robust, eval-driven lifecycle for LLMs in high-stakes healthcare applications. Drawing from scaling Phoenix, she details how to design representative datasets, align LLM-as-judge prompts with human annotators, enforce custom guardrails, and…",
+  "src": [
+   [
+    "InfoQ",
+    "https://www.infoq.com/presentations/llm-evaluations-healthcare-production/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+   ]
+  ]
+ },
+ {
   "id": "a2b75b2c987a",
   "cat": "AI Agents",
   "t": "Three weeks after launching NotchDaddy: 0 sales and no analytics",
@@ -221,8 +578,59 @@
   ]
  },
  {
+  "id": "be52d4d70c14",
+  "cat": "AI Models & LLMs",
+  "t": "River-1-Base now available on AI Gateway",
+  "d": "2027-01-01T00:00+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Vercel",
+  "sc": 2,
+  "sum": "River-1-Base from River AI is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native 1M-token context window. River trained it with a focus on code,…",
+  "src": [
+   [
+    "Vercel",
+    "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway"
+   ]
+  ]
+ },
+ {
+  "id": "7e12399281ec",
+  "cat": "Web Dev",
+  "t": "unkernel",
+  "d": "2026-12-31T23:47+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "Simon Willison",
+  "sc": 1,
+  "sum": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in…",
+  "src": [
+   [
+    "Simon Willison",
+    "https://simonwillison.net/2026/Dec/31/unkernel/"
+   ]
+  ]
+ },
+ {
+  "id": "c6effd7a310e",
+  "cat": "AI Models & LLMs",
+  "t": "2026’s biggest power play",
+  "d": "2026-12-31T22:50+00:00",
+  "dl": "1 Jan 2027",
+  "s": "auto",
+  "sl": "The Verge AI",
+  "sc": 1,
+  "sum": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion…",
+  "src": [
+   [
+    "The Verge AI",
+    "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+   ]
+  ]
+ },
+ {
   "id": "4c6ab9431c9c",
-  "cat": "AI Agents",
+  "cat": "Tech News",
   "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
   "d": "2026-12-31T22:33+00:00",
   "dl": "1 Jan 2027",
@@ -579,7 +987,7 @@
  },
  {
   "id": "5d59c2557756",
-  "cat": "Security",
+  "cat": "AI Agents",
   "t": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
   "d": "2026-12-31T07:06+00:00",
   "dl": "31 Dec 2026",
